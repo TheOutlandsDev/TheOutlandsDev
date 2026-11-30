@@ -14,27 +14,16 @@ I build local software for reporting, source review, and operating systems peopl
 
 ## Codex research
 
-I investigate Codex reliability through source review and isolated tests. I aim to give maintainers and other developers a clear account of what I observed, what I checked, and where the evidence stops.
+I contribute to OpenAI’s Codex projects through independent source review, isolated reproductions, regression tests, and upstream patches. One PR I authored has merged. Six issues I investigated have corresponding merged fixes, and I reviewed or tested seven other PRs that later merged.
 
-I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. My first authored PR merged in Codex Security. Six issues I investigated have corresponding fixes in merged Codex PRs, and I reviewed or tested seven other PRs that later merged. The research record links the changes and explains what I verified.
+| Selected work | What I did |
+| --- | --- |
+| [Static verification docs](https://github.com/openai/codex-security/pull/2744) | Authored the merged clarification of how the CLI’s static verification mode works. |
+| [Token accounting](https://github.com/openai/codex-security/pull/2757) | Proposed rejecting inexact token totals. The tested tree passed all six offline Linux SDK shards. |
+| [Report coverage and terminal diagnostics](docs/CODEX-RESEARCH.md#pull-requests-i-opened) | Proposed fixes that show why dependency searches were incomplete and which evidence sources could not run. |
+| [Guardian policy refresh](https://github.com/openai/codex/issues/64736) | Reported the generic host error and tested thread-specific diagnostics in two offline Rust regressions. |
 
-| Selected work | What I investigated | Public evidence |
-| --- | --- | --- |
-| **Codex Security documentation** | Merged a clarification of how static verification mode works. | [PR #2744](https://github.com/openai/codex-security/pull/2744) |
-| **Codex Security token totals** | Open fix for inexact token totals. The tree at `a2a9516` passed all six offline Linux SDK shards. | [PR #2757](https://github.com/openai/codex-security/pull/2757) |
-| **Codex Action run manifest** | Open proposal for an opt-in run manifest. Fork CI and a hosted synthetic composite check passed. | [PR #194](https://github.com/openai/codex-action/pull/194) |
-| **Codex Security GPT-6.2 Sol pricing** | Draft adds published Standard rates to the SDK estimator. All six offline Linux SDK shards passed on the recorded test merge. | [PR #2774](https://github.com/openai/codex-security/pull/2774) |
-| **Codex Security Markdown reports** | Draft shows repository search details alongside stack records. Focused offline renderer tests and a repository-only export check passed. | [PR #2879](https://github.com/openai/codex-security/pull/2879) |
-| **Codex Security terminal summaries** | Draft shows reasons for partial repository searches in the compact CLI summary. All 33 focused offline renderer tests passed. | [PR #2883](https://github.com/openai/codex-security/pull/2883) |
-| **Codex Security evidence source status** | Draft identifies unavailable and skipped evidence sources in the compact CLI summary. The follow-up passed 32 standalone and 35 combined focused tests offline. | [PR #2884](https://github.com/openai/codex-security/pull/2884) |
-| **Guardian policy refresh diagnostics** | Reported the generic host error and tested thread-specific diagnostics in two offline Rust regressions. | [Issue #64736](https://github.com/openai/codex/issues/64736) |
-| **Codex Security reviews** | Reproduced custom-tool streaming and Deep Scan state gaps that the PR authors confirmed and patched. A separate synthetic repository test found a Python `TYPE_CHECKING` import classified as a runtime caller in PR #2776; the author has not replied. | [PR #2707 review](https://github.com/openai/codex-security/pull/2707#issuecomment-6968962697) · [PR #2710 review](https://github.com/openai/codex-security/pull/2710#issuecomment-6969692290) · [PR #2776 review](https://github.com/openai/codex-security/pull/2776#issuecomment-7048158459) |
-| **Plugin refresh latency** | Measured Git-backed plugin refresh delays and compared a local Linux candidate with upstream behavior. | [Issue #58885](https://github.com/openai/codex/issues/58885) |
-| **File search accuracy** | Checked how overlapping roots produced duplicate results and displaced valid matches. OpenAI’s fix merged. | [Issue #60591](https://github.com/openai/codex/issues/60591) · [Fix #60845](https://github.com/openai/codex/pull/60845) |
-| **Thread search** | Investigated a Unicode substring search miss and tested a local candidate. OpenAI’s case-folding fix merged. | [Issue #60589](https://github.com/openai/codex/issues/60589) · [Fix #60759](https://github.com/openai/codex/pull/60759) |
-| **Terminal math rendering** | Checked underbrace annotations locally and proposed a terminal layout. OpenAI’s renderer change merged. | [Issue #61792](https://github.com/openai/codex/issues/61792#issuecomment-6936878768) · [Fix #62577](https://github.com/openai/codex/pull/62577) |
-
-[Read the full Codex research record and dated maintainer notes](docs/CODEX-RESEARCH.md).
+[See the OpenAI work index](docs/CODEX-RESEARCH.md) for **14 pull requests and 58 issues** I opened, reviewed, or discussed, along with test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 
