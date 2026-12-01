@@ -14,16 +14,17 @@ I build local software for reporting, source review, and operating systems peopl
 
 ## Codex research
 
-I contribute to OpenAI’s Codex projects through independent source review, isolated reproductions, regression tests, and upstream patches. One PR I authored has merged. Six issues I investigated have corresponding merged fixes, and I reviewed or tested seven other PRs that later merged.
+I contribute to OpenAI’s Codex projects through independent source review, isolated reproductions, regression tests, and upstream patches. I opened 11 upstream PRs. One merged, eight are open for review, and two are drafts. Six issues I investigated have corresponding merged fixes. I’ve also reviewed and tested other contributors’ pull requests.
 
 | Selected work | What I did |
 | --- | --- |
 | [Static verification docs](https://github.com/openai/codex-security/pull/2744) | Authored the merged clarification of how the CLI’s static verification mode works. |
 | [Token accounting](https://github.com/openai/codex-security/pull/2757) | Proposed rejecting inexact token totals. The tested tree passed all six offline Linux SDK shards. |
 | [Report coverage and terminal diagnostics](docs/CODEX-RESEARCH.md#pull-requests-i-opened) | Proposed fixes that show why dependency searches were incomplete and which evidence sources could not run. |
+| [Codex Action command environments](https://github.com/openai/codex-action/pull/196) | Clarified environment handling and verified four offline cases with a fake CLI. |
 | [Guardian policy refresh](https://github.com/openai/codex/issues/64736) | Reported the generic host error and tested thread-specific diagnostics in two offline Rust regressions. |
 
-[See the OpenAI work index](docs/CODEX-RESEARCH.md) for **14 pull requests and 58 issues** I opened, reviewed, or discussed, along with test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
+[See the OpenAI work index](docs/CODEX-RESEARCH.md) for **18 pull requests and 58 issues** I opened, reviewed, or discussed, along with test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 

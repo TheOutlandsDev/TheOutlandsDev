@@ -8,7 +8,7 @@ This is my public record of independent work across Codex, Codex Security, and C
 
 ## OpenAI repository contributions
 
-As of November 30, 2026, this index covers **14 pull requests and 58 issues**. I opened seven PRs. One has merged and six are open, including four drafts.
+As of December 1, 2026, this index covers **18 pull requests and 58 issues**. I opened 11 PRs. One merged, eight are open for review, and two are drafts.
 
 ### Upstream outcomes
 
@@ -23,17 +23,22 @@ My [static verification documentation PR](https://github.com/openai/codex-securi
 | [Installer PATH quoting (#60494)](https://github.com/openai/codex/issues/60494) | [Escape shell metacharacters in PATH entries](https://github.com/openai/codex/pull/62055) |
 | [Abandoned Git temp directories (#60615)](https://github.com/openai/codex/issues/60615) | [Reclaim temporary trusted Git repositories](https://github.com/openai/codex/pull/61180) |
 
-I reviewed or tested seven other PRs that later merged.
+I’ve also reviewed and tested other contributors’ pull requests.
 
 ### Pull requests I opened
 
 - [Codex Security static verification docs (PR #2744)](https://github.com/openai/codex-security/pull/2744). Merged after maintainer approval. The documentation clarifies that `--verification-mode static` changes Codex’s instructions. The SDK assigns the same thread permissions in static and standard modes.
 - [Codex Security safe token totals (PR #2757)](https://github.com/openai/codex-security/pull/2757). Open. The tree at `a2a9516` passed all six offline Linux SDK shards with 13,570 passed, 171 skipped, one TODO, and zero failures. Upstream hosted workflows were awaiting approval at the November 30 check.
 - [Codex Action run manifest (PR #194)](https://github.com/openai/codex-action/pull/194). Open. The optional manifest passed four Linux jobs on the fork and a [GitHub-hosted composite Action check](https://github.com/TheOutlandsDev/codex-action/actions/runs/44437763378) with synthetic success and failure cases. Those tests covered Linux without a real model call.
-- [Codex Security GPT-6.2 Sol pricing (PR #2774)](https://github.com/openai/codex-security/pull/2774). Draft. All six offline Linux SDK shards passed on test merge `76e7513` with 13,553 passed, 171 skipped, one TODO, and zero failures.
-- [Codex Security Markdown search coverage (PR #2879)](https://github.com/openai/codex-security/pull/2879). Draft. The 12 focused offline renderer tests passed. A repository-only synthetic export on `0150745` displayed the search detail under **Search coverage records** and kept **Report limitations** separate.
-- [Codex Security terminal summary (PR #2883)](https://github.com/openai/codex-security/pull/2883). Draft. The compact CLI summary shows reasons recorded in partial repository searches and preserves the existing `Gap:` line for an identical report limitation. The original regressions reproduced the missing output on `4370dd37a527`. The follow-up at `7000048` passed all 33 focused renderer tests offline and keeps routine match counts out of partial-search diagnostics.
-- [Codex Security evidence source status (PR #2884)](https://github.com/openai/codex-security/pull/2884). Draft. The compact terminal identifies unavailable and skipped evidence sources. The mixed-source follow-up at `ce61c55` passed 32 focused tests offline. Both local merge orders with #2883 produced the same tree, which passed 35 focused tests offline.
+- [Codex Security GPT-6.2 Sol pricing (PR #2774)](https://github.com/openai/codex-security/pull/2774). Open for review. All six offline Linux SDK shards passed on test merge `76e7513` with 13,553 passed, 171 skipped, one TODO, and zero failures.
+- [Codex Security Markdown search coverage (PR #2879)](https://github.com/openai/codex-security/pull/2879). Open for review. A repository-only synthetic export displayed the detail under **Search coverage records** and kept **Report limitations** separate. A test-only follow-up makes the regression independent of heading wording and level. The test merge `378d62d` passed 37 focused renderer tests and SDK TypeScript offline on Linux.
+- [Codex Security terminal summary (PR #2883)](https://github.com/openai/codex-security/pull/2883). Open for review. The compact CLI summary shows reasons recorded in partial repository searches and preserves the existing `Gap:` line for an identical report limitation. The original regressions reproduced the missing output on `4370dd37a527`. The follow-up at `7000048` passed all 33 focused renderer tests offline and keeps routine match counts out of partial-search diagnostics.
+- [Codex Security evidence source status (PR #2884)](https://github.com/openai/codex-security/pull/2884). Open for review. The compact terminal identifies unavailable and skipped evidence sources. The mixed-source follow-up at `ce61c55` passed 32 focused tests offline. Both local merge orders with #2883 produced the same tree, which passed 35 focused tests offline.
+
+- [Codex Action command environments (PR #196)](https://github.com/openai/codex-action/pull/196). Open for review. The README explains which environment values reach the CLI and how Codex applies a separate policy to commands it runs. Four offline Linux cases passed with a fake CLI. The full privileged launch and hosted Actions remain unverified.
+- [Codex Security Windows scan-output diagnostic (PR #2890)](https://github.com/openai/codex-security/pull/2890). Draft. Shows the rejected directory when the native validator can identify it. Independent Linux verification recorded 10 focused passes and 30 Windows-only skips. Native Windows linking, addon loading, and runtime behavior remain unverified.
+- [Codex Security approval-policy diagnostic (PR #2891)](https://github.com/openai/codex-security/pull/2891). Open for review. Warns about an unrecognized effective approval policy while preserving approval behavior. All 150 focused tests ran offline on Linux. Full SDK suite coverage remains unverified.
+- [Codex Security Deep Scan dry-run status (PR #2901)](https://github.com/openai/codex-security/pull/2901). Draft. Clarifies that a successful dry run leaves the worker sandbox unverified. The PR reports 104 focused offline Linux passes and unchanged JSON in synthetic Standard and Deep dry runs. Worker sandbox enforcement was outside the test scope.
 
 ### PR reviews and follow-ups
 
