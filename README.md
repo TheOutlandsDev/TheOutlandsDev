@@ -32,6 +32,7 @@ These projects cover self-hosting, local AI development, mobile development, and
 | Project | What it does | Start here |
 | --- | --- | --- |
 | **Private Workspace Blueprint** | Shows how to assemble a private app hub with Homepage, Docker, and Tailscale. Runnable examples cover owner and reader roles, state, recovery, and OIDC with a fake provider. | [Build guide](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint) |
+| **Container Resource Governor** | Replays a container CPU policy that raises priority for active workloads, lowers it after an idle cooldown, and protects workloads when telemetry is stale or missing. The demo uses fictional activity. | [Run the replay](https://github.com/TheOutlandsDev/container-resource-governor) |
 | **Agent Workbench** | Provides a browser workspace for running an opted-in local coding workflow against a project copy, inspecting the diff, and downloading a patch for review. | [Invented demo and setup](https://github.com/TheOutlandsDev/outlands-agent-workbench) |
 | **Dev Phone** | Documents an Android development console that runs small programs locally and connects to an existing development PC. Includes acceptance evidence from one evaluated phone. | [Source and method](https://github.com/TheOutlandsDev/outlands-dev-phone) |
 | **OUTLANDS Protocol** | An original Rust reference implementation for studying account transitions, consensus, storage, and peer sessions. Published as research source. | [Component map and checks](https://github.com/TheOutlandsDev/outlands-protocol) |
@@ -77,6 +78,7 @@ I build game systems, modding tools, and server recovery workflows. The project 
 | Validate source, compare revisions, or run a reporting exercise | [Developer Workspace and SQL Report Workbench guide](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/START-HERE.md) |
 | See a local dashboard with invented CPU, memory, and network data | [Resource Monitor browser demo](https://connor-oshea-outlands.thatrobotguy.chatgpt.site/demos/resource-monitor/) |
 | Prepare a bounded source export with file selection and hash evidence | [Source Export Gate](https://github.com/TheOutlandsDev/source-export-gate) |
+| Verify that a backup restores the records you expect | [SQLite Backup and Restore Replay](https://github.com/TheOutlandsDev/sqlite-backup-restore-replay) |
 | Follow short, reproducible examples across categories | [Public tool workshops](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/workshops) · [Worked methods](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/methodology/worked-examples) |
 
 [See the application download references, platform checks, and case notes](docs/APPLICATION-NOTES.md).
