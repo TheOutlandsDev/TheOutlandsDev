@@ -8,7 +8,7 @@ This is my public record of independent work across Codex, Codex Security, and C
 
 ## OpenAI repository contributions
 
-As of December 1, 2026, this index covers **18 pull requests and 58 issues**. I opened 11 PRs. One merged, eight are open for review, and two are drafts.
+This index covers **20 pull requests and 58 issues**. As of December 2, 2026, I’ve opened 12 PRs. One has merged, ten are open for review, and one is a draft.
 
 ### Upstream outcomes
 
@@ -38,7 +38,8 @@ I’ve also reviewed and tested other contributors’ pull requests.
 - [Codex Action command environments (PR #196)](https://github.com/openai/codex-action/pull/196). Open for review. The README explains which environment values reach the CLI and how Codex applies a separate policy to commands it runs. Four offline Linux cases passed with a fake CLI. The full privileged launch and hosted Actions remain unverified.
 - [Codex Security Windows scan-output diagnostic (PR #2890)](https://github.com/openai/codex-security/pull/2890). Draft. Shows the rejected directory when the native validator can identify it. Independent Linux verification recorded 10 focused passes and 30 Windows-only skips. Native Windows linking, addon loading, and runtime behavior remain unverified.
 - [Codex Security approval-policy diagnostic (PR #2891)](https://github.com/openai/codex-security/pull/2891). Open for review. Warns about an unrecognized effective approval policy while preserving approval behavior. All 150 focused tests ran offline on Linux. Full SDK suite coverage remains unverified.
-- [Codex Security Deep Scan dry-run status (PR #2901)](https://github.com/openai/codex-security/pull/2901). Draft. Clarifies that a successful dry run leaves the worker sandbox unverified. The PR reports 104 focused offline Linux passes and unchanged JSON in synthetic Standard and Deep dry runs. Worker sandbox enforcement was outside the test scope.
+- [Codex Security Deep Scan dry-run status (PR #2901)](https://github.com/openai/codex-security/pull/2901). Open for review. Clarifies that a successful dry run leaves the worker sandbox unverified. The PR reports 104 focused offline Linux passes and unchanged JSON in synthetic Standard and Deep dry runs. Worker sandbox enforcement was outside the test scope.
+- [Codex Security Standard dry-run checkpoint (PR #2910)](https://github.com/openai/codex-security/pull/2910). Open for review. Explains when a Standard scan can first save an incomplete draft after a usable threat model is available. The PR reports seven focused CLI dry-run passes offline on Linux and byte-for-byte JSON parity in synthetic Standard and Deep dry runs.
 
 ### PR reviews and follow-ups
 
@@ -48,7 +49,8 @@ I’ve also reviewed and tested other contributors’ pull requests.
 - [Codex Security image evidence review (PR #2740)](https://github.com/openai/codex-security/pull/2740#issuecomment-6995580599): raised a synthetic APK `distro` qualifier case that made a fixed-version claim ambiguous. The current draft treats a changed or missing qualifier as inconclusive; I have not independently tested that updated head or a real image.
 - [Codex Security dependency discovery review (PR #2776)](https://github.com/openai/codex-security/pull/2776#issuecomment-7048158459): a three-case synthetic helper check and a full `discoverDependencyRepository` run on a disposable Git repository classified an `if TYPE_CHECKING:` Python import as a runtime caller. The runtime-import and comment-only controls behaved as expected. OpenGrep was unavailable; no deployed scanner result, security impact, or author response is claimed.
 - [Codex Security npm wildcard PR review (PR #2857)](https://github.com/openai/codex-security/pull/2857#issuecomment-7257635788). Traced a separate Markdown search-coverage gap during review. I filed [issue #2878](https://github.com/openai/codex-security/issues/2878) and opened the focused renderer fix in [PR #2879](https://github.com/openai/codex-security/pull/2879).
-- [Codex Action resolved CLI version review (PR #174)](https://github.com/openai/codex-action/pull/174#issuecomment-7061711726). Flagged a YAML parse error and checked version reporting with synthetic unset, pinned, and range inputs. I [retested the revised head offline](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385).
+- [Codex Action resolved CLI version review (PR #174)](https://github.com/openai/codex-action/pull/174#issuecomment-7061711726). I flagged a YAML parse error and asked for the description to reflect how the proxy resolves its version. The author repaired the YAML and clarified that the proxy still resolves from the original `codex-version` input. I verified that the YAML parses and the Action reports the expected CLI version for unset, pinned, and range inputs. [Offline retest on `ad2121f`](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385)
+- [Codex Security Python dependency pin review (PR #2875)](https://github.com/openai/codex-security/pull/2875#issuecomment-7337342413). I proposed a regression for two conflicting pins in the same requirements file. The author added it. All three focused dependency-discovery tests passed offline on Linux at `92c50bf`. Removing the single-match guard in a temporary control made the new assertion fail because discovery attributed a version to the conflicting caller. [Author's update](https://github.com/openai/codex-security/pull/2875#issuecomment-7337654034) · [My offline retest](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
 
 ## Investigations
 

@@ -14,7 +14,7 @@ I build local software for reporting, source review, and operating systems peopl
 
 ## Codex research
 
-I contribute to OpenAI’s Codex projects through independent source review, isolated reproductions, regression tests, and upstream patches. I opened 11 upstream PRs. One merged, eight are open for review, and two are drafts. Six issues I investigated have corresponding merged fixes. I’ve also reviewed and tested other contributors’ pull requests.
+I contribute to OpenAI’s Codex projects through independent source review, isolated reproductions, regression tests, and upstream patches. As of December 2, 2026, I’ve opened 12 upstream PRs. One has merged, ten are open for review, and one is a draft. Six issues I investigated have corresponding merged fixes. I’ve also reviewed and tested other contributors’ pull requests.
 
 | Selected work | What I did |
 | --- | --- |
@@ -24,7 +24,12 @@ I contribute to OpenAI’s Codex projects through independent source review, iso
 | [Codex Action command environments](https://github.com/openai/codex-action/pull/196) | Clarified environment handling and verified four offline cases with a fake CLI. |
 | [Guardian policy refresh](https://github.com/openai/codex/issues/64736) | Reported the generic host error and tested thread-specific diagnostics in two offline Rust regressions. |
 
-[See the OpenAI work index](docs/CODEX-RESEARCH.md) for **18 pull requests and 58 issues** I opened, reviewed, or discussed, along with test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
+### Selected PR reviews
+
+- I flagged invalid YAML and a mismatch between the description and how the Action resolved the proxy version. I retested the author's correction offline with unset, pinned, and range inputs. [Codex Action #174](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385)
+- I proposed a regression for conflicting Python pins. The author added it, and I verified offline that it catches a version being assigned despite conflicting pins. [Codex Security #2875](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
+
+[See the OpenAI work index](docs/CODEX-RESEARCH.md) for **20 pull requests and 58 issues** I opened, reviewed, or discussed, along with test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 
