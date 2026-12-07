@@ -14,22 +14,22 @@ I build local software for reporting, source review, and operating systems peopl
 
 ## Codex research
 
-I contribute to OpenAI’s Codex projects through independent source review, isolated reproductions, regression tests, and upstream patches. As of December 2, 2026, I’ve opened 12 upstream PRs. One has merged, ten are open for review, and one is a draft. Six issues I investigated have corresponding merged fixes. I’ve also reviewed and tested other contributors’ pull requests.
+I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. As of December 7, 2026, I’ve opened **13 upstream PRs**. Two merged, three are open for review, one is a draft, and seven closed with maintainer follow-ups. Two of those follow-ups merged.
 
 | Selected work | What I did |
 | --- | --- |
-| [Static verification docs](https://github.com/openai/codex-security/pull/2744) | Authored the merged clarification of how the CLI’s static verification mode works. |
-| [Token accounting](https://github.com/openai/codex-security/pull/2757) | Proposed rejecting inexact token totals. The tested tree passed all six offline Linux SDK shards. |
-| [Report coverage and terminal diagnostics](docs/CODEX-RESEARCH.md#pull-requests-i-opened) | Proposed fixes that show why dependency searches were incomplete and which evidence sources could not run. |
-| [Codex Action command environments](https://github.com/openai/codex-action/pull/196) | Clarified environment handling and verified four offline cases with a fake CLI. |
-| [Guardian policy refresh](https://github.com/openai/codex/issues/64736) | Reported the generic host error and tested thread-specific diagnostics in two offline Rust regressions. |
+| [Deep Scan dry-run status (#2901)](https://github.com/openai/codex-security/pull/2901) | **Merged.** Clarified that a successful dry run leaves the worker sandbox unverified. The final head passed hosted CI. |
+| [Static verification docs (#2744)](https://github.com/openai/codex-security/pull/2744) | **Merged.** Clarified what static verification changes and which thread permissions the SDK uses. |
+| [Markdown search coverage (#2879)](https://github.com/openai/codex-security/pull/2879) | Added repository search details to the Markdown report. The [maintainer follow-up (#2893)](https://github.com/openai/codex-security/pull/2893) merged with both original commits. |
+| [Windows scan-output diagnostics (#2890)](https://github.com/openai/codex-security/pull/2890) | Traced a missing path diagnostic and verified my change on Linux. The [merged SDK follow-up (#2896)](https://github.com/openai/codex-security/pull/2896) names the file blocking creation of the output directory. |
+| [Safe token totals (#2757)](https://github.com/openai/codex-security/pull/2757) | Added checks for inexact token totals. The original tested tree passed all six offline Linux SDK shards. The [maintainer follow-up (#3025)](https://github.com/openai/codex-security/pull/3025) is open for review. |
 
 ### Selected PR reviews
 
 - I flagged invalid YAML and a mismatch between the description and how the Action resolved the proxy version. I retested the author's correction offline with unset, pinned, and range inputs. [Codex Action #174](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385)
 - I proposed a regression for conflicting Python pins. The author added it, and I verified offline that it catches a version being assigned despite conflicting pins. [Codex Security #2875](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
 
-[See the OpenAI work index](docs/CODEX-RESEARCH.md) for **20 pull requests and 58 issues** I opened, reviewed, or discussed, along with test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
+The [OpenAI work index](docs/CODEX-RESEARCH.md) tracks **21 pull requests and 58 issue references** and links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 
