@@ -31,7 +31,7 @@ I contribute to OpenAI’s Codex projects through source review, isolated reprod
 - I flagged invalid YAML and a mismatch between the description and how the Action resolved the proxy version. I retested the author's correction offline with unset, pinned, and range inputs. [Codex Action #174](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385)
 - I proposed a regression for conflicting Python pins. The author added it, and I verified offline that it catches a version being assigned despite conflicting pins. [Codex Security #2875](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
 
-The [OpenAI work index](docs/CODEX-RESEARCH.md) tracks **21 pull requests and 59 issue references** and links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
+The [OpenAI work index](docs/CODEX-RESEARCH.md) tracks **22 pull requests and 60 issue references** and links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 

@@ -8,7 +8,7 @@ This is my public record of independent work across Codex, Codex Security, Codex
 
 ## OpenAI repository contributions
 
-This index covers **21 pull requests and 59 issue references**. As of December 9, 2026, I’ve opened 13 PRs. Two merged directly, three are open for review, one is a draft, and seven closed with maintainer follow-ups.
+This index covers **22 pull requests and 60 issue references**. As of December 9, 2026, I’ve opened 13 PRs. Two merged directly, three are open for review, one is a draft, and seven closed with maintainer follow-ups.
 
 ### Upstream outcomes
 
@@ -56,7 +56,7 @@ I’ve also reviewed and tested other contributors’ pull requests.
 
 ### PR reviews and follow-ups
 
-- [Codex Security compatibility proxy review (PR #2707)](https://github.com/openai/codex-security/pull/2707#issuecomment-6968962697): reproduced a custom-tool streaming failure in the proposed patch with a synthetic local Responses endpoint. The [PR author confirmed and fixed it](https://github.com/openai/codex-security/pull/2707#issuecomment-6971394981); my original synthetic fixture passed against the updated files, as did the focused Bun suite (16/16). The current head `74edfd3` remains open and received a maintainer approval after the latest proxy fixes. I did not test a live provider or a released build.
+- [Codex Security compatibility proxy review (PR #2707)](https://github.com/openai/codex-security/pull/2707#issuecomment-6968962697): reproduced a custom-tool streaming failure in the proposed patch with a synthetic local Responses endpoint. The [PR author confirmed and fixed it](https://github.com/openai/codex-security/pull/2707#issuecomment-6971394981); my original synthetic fixture passed against the updated files, as did the focused Bun suite (16/16). The PR merged on December 9, 2026, from head `74edfd3`. I did not test a live provider or a released build.
 - [Codex Security Deep Scan review (PR #2710)](https://github.com/openai/codex-security/pull/2710#issuecomment-6969692290): identified a local-versus-persisted terminal-state mismatch when a parent-turn refusal arrives after finish commits. The [PR author confirmed and patched it](https://github.com/openai/codex-security/pull/2710#issuecomment-6972522659). A synthetic real-Workbench check established the persistence rule, and focused local coordinator/error tests with the updated PR files passed 138/138. The current head `dd7d3cd` remains open and received a maintainer approval after the restart-case fix. Desktop timing and a full real-store coordinator race remain unverified.
 - [Codex Security ArmorCode import review (PR #2728)](https://github.com/openai/codex-security/pull/2728#issuecomment-6994142981): an exact PR-head, three-row synthetic importer test found that unusable locations suppressed a valid `filePath` fallback. The [author says they added the fallback and regression tests](https://github.com/openai/codex-security/pull/2728#issuecomment-7044700723); I have not independently tested the updated head or a full CLI import.
 - [Codex Security image evidence review (PR #2740)](https://github.com/openai/codex-security/pull/2740#issuecomment-6995580599): raised a synthetic APK `distro` qualifier case that made a fixed-version claim ambiguous. The current draft treats a changed or missing qualifier as inconclusive; I have not independently tested that updated head or a real image.
@@ -64,6 +64,7 @@ I’ve also reviewed and tested other contributors’ pull requests.
 - [Codex Security npm wildcard PR review (PR #2857)](https://github.com/openai/codex-security/pull/2857#issuecomment-7257635788). Traced a separate Markdown search-coverage gap during review. I filed [issue #2878](https://github.com/openai/codex-security/issues/2878) and opened the focused renderer fix in [PR #2879](https://github.com/openai/codex-security/pull/2879).
 - [Codex Action resolved CLI version review (PR #174)](https://github.com/openai/codex-action/pull/174#issuecomment-7061711726). I flagged a YAML parse error and asked for the description to reflect how the proxy resolves its version. The author repaired the YAML and clarified that the proxy still resolves from the original `codex-version` input. I verified that the YAML parses and the Action reports the expected CLI version for unset, pinned, and range inputs. [Offline retest on `ad2121f`](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385)
 - [Codex Security Python dependency pin review (PR #2875)](https://github.com/openai/codex-security/pull/2875#issuecomment-7337342413). I proposed a regression for two conflicting pins in the same requirements file. The author added it. All three focused dependency-discovery tests passed offline on Linux at `92c50bf`. Removing the single-match guard in a temporary control made the new assertion fail because discovery attributed a version to the conflicting caller. [Author's update](https://github.com/openai/codex-security/pull/2875#issuecomment-7337654034) · [My offline retest](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
+- [Cookbook Bedrock prompt caching review (PR #3229)](https://github.com/openai/openai-cookbook/pull/3229#issuecomment-7502282713). I found that the notebook reported a cache hit when cached tokens exceeded the total input tokens. The author added a bounds check. My offline retest on `2986b2f` passed all 21 synthetic cases and the saved-output audit. [Author’s update](https://github.com/openai/openai-cookbook/pull/3229#issuecomment-7515965277) · [My retest](https://github.com/openai/openai-cookbook/pull/3229#issuecomment-7559298397)
 
 ## Investigations
 
@@ -115,10 +116,11 @@ Each entry links to the public discussion. I opened the items marked **Opened**.
 | [#2878](https://github.com/openai/codex-security/issues/2878) Markdown exploitability reports omit repository search coverage details | Opened; closed completed after [PR #2893](https://github.com/openai/codex-security/pull/2893) merged |
 | [#2575](https://github.com/openai/codex-security/issues/2575) Document a model-free preflight for the actual Deep Scan worker sandbox | Discussion |
 
-#### Codex Action (1)
+#### Codex Action (2)
 
 | Issue | Work |
 | --- | --- |
+| [#207](https://github.com/openai/codex-action/issues/207) Clarify what happens when `output-file` is omitted | Opened. Offline tests verified `final-message` with and without the input. [Two-line docs patch](https://github.com/openai/codex-action/compare/main...TheOutlandsDev:docs/clarify-output-file) is available for maintainer review. |
 | [#178](https://github.com/openai/codex-action/issues/178) Expose trustworthy raw JSONL telemetry from Codex Exec Action | Discussion |
 
 #### Codex (55)
