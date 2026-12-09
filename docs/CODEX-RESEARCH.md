@@ -8,7 +8,7 @@ This is my public record of independent work across Codex, Codex Security, Codex
 
 ## OpenAI repository contributions
 
-This index covers **21 pull requests and 58 issue references**. As of December 9, 2026, I’ve opened 13 PRs. Two merged, three are open for review, one is a draft, and seven closed with maintainer follow-ups.
+This index covers **21 pull requests and 58 issue references**. As of December 9, 2026, I’ve opened 13 PRs. Two merged directly, three are open for review, one is a draft, and seven closed with maintainer follow-ups.
 
 ### Upstream outcomes
 
@@ -36,13 +36,13 @@ I’ve also reviewed and tested other contributors’ pull requests.
 
 #### Open for review
 
-- [Codex Security approval-policy diagnostic (PR #2891)](https://github.com/openai/codex-security/pull/2891). Warns about an unrecognized approval policy while preserving approval behavior. A maintainer tested the behavior and addressed review findings; all current checks passed on `888130e`, and the latest automated review found no major issues. No formal human approval has been recorded yet. [Maintainer validation](https://github.com/openai/codex-security/pull/2891#issuecomment-7520983330)
+- [Codex Security approval-policy diagnostic (PR #2891)](https://github.com/openai/codex-security/pull/2891). Warns about an unrecognized approval policy while preserving approval behavior. A maintainer verified on `888130e0` that the warning appeared once on stderr and stdout remained valid JSON. Both review threads were resolved. [Maintainer verification](https://github.com/openai/codex-security/pull/2891#issuecomment-7520983330) · [Approval request](https://github.com/openai/codex-security/pull/2891#issuecomment-7555219035)
 - [Codex Action run manifest (PR #194)](https://github.com/openai/codex-action/pull/194). The optional manifest passed four Linux jobs on the fork. A hosted downstream workflow with a fake CLI verified that an intentional Codex failure still produced a manifest and left its job failed. An early setup failure produced no manifest. The current `852a560` workflow remains approval-gated, with no maintainer reply. [Hosted results](https://github.com/openai/codex-action/pull/194#issuecomment-7099934486)
 - [Codex Action command environments (PR #196)](https://github.com/openai/codex-action/pull/196). The README explains which environment values reach the CLI and how Codex applies a separate policy to commands it runs. Four offline Linux cases passed with a fake CLI. The current `b4da012` workflow remains approval-gated, with no maintainer reply. The full privileged launch and hosted Actions remain unverified.
 
 #### Draft
 
-- [OpenAI Cookbook Pinecone tool results (PR #3378)](https://github.com/openai/openai-cookbook/pull/3378). Fixes an example that reused an earlier Pinecone result with a new tool call ID and corrects two Pinecone query vectors to use a flat list. Three focused offline cases and all 18 code cells in a mocked replay passed on current head `a26f90d`. The notebook workflow remains approval-gated; live service behavior remains unverified.
+- [OpenAI Cookbook Pinecone tool results (PR #3378)](https://github.com/openai/openai-cookbook/pull/3378). Uses the current Pinecone result and the matching tool call ID. On `a26f90d`, the Pinecone SDK with a fake HTTP transport confirmed both queries sent flat vectors. All 18 notebook code cells passed in order with mocked services. Live service behavior remains unverified.
 
 #### Continued by maintainers
 
@@ -52,7 +52,7 @@ I’ve also reviewed and tested other contributors’ pull requests.
 - [Codex Security GPT-6.2 Sol pricing (PR #2774)](https://github.com/openai/codex-security/pull/2774). All six offline Linux SDK shards passed on test merge `76e7513` with 13,553 passed, 171 skipped, one TODO, and zero failures. The [maintainer follow-up (#3021)](https://github.com/openai/codex-security/pull/3021) is open with two maintainer approvals on current head `608a1e5`; 55 current checks passed and two were skipped.
 - [Codex Security terminal summary (PR #2883)](https://github.com/openai/codex-security/pull/2883). The compact CLI summary shows reasons for partial repository searches. The original follow-up at `7000048` passed 33 focused offline renderer tests. The [maintainer follow-up (#2894)](https://github.com/openai/codex-security/pull/2894) has review approval and remains open.
 - [Codex Security evidence source status (PR #2884)](https://github.com/openai/codex-security/pull/2884). The compact terminal identifies unavailable and skipped evidence sources. The original mixed-source follow-up at `ce61c55` passed 32 focused tests offline. The [maintainer follow-up (#2895)](https://github.com/openai/codex-security/pull/2895) has review approval and remains open.
-- [Codex Security Standard dry-run checkpoint (PR #2910)](https://github.com/openai/codex-security/pull/2910). Explains when a Standard scan can first save an incomplete draft after a usable threat model is available. The original PR reported seven focused offline Linux passes and unchanged JSON output in synthetic Standard and Deep dry runs. The [maintainer follow-up (#3022)](https://github.com/openai/codex-security/pull/3022) merged December 9 after two maintainer approvals.
+- [Codex Security Standard dry-run checkpoint (PR #2910)](https://github.com/openai/codex-security/pull/2910). Explains when a Standard scan can first save an incomplete draft after a usable threat model is available. The original PR reported seven focused offline Linux passes and unchanged JSON output in synthetic Standard and Deep dry runs. The [maintainer follow-up (#3022)](https://github.com/openai/codex-security/pull/3022) merged on December 9, 2026.
 
 ### PR reviews and follow-ups
 

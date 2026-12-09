@@ -14,15 +14,15 @@ I build local software for reporting, source review, and operating systems peopl
 
 ## Codex research
 
-I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. As of December 9, 2026, I’ve opened **13 upstream PRs**. Two merged, three are open for review, one is a draft, and seven closed with maintainer follow-ups. Three of those follow-ups merged.
+I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. As of December 9, 2026, I’ve opened **13 upstream PRs**. Two merged directly, three are open for review, one is a draft, and seven closed with maintainer follow-ups. Three of those follow-ups merged.
 
 | Selected work | What I did |
 | --- | --- |
 | [Deep Scan dry-run status (#2901)](https://github.com/openai/codex-security/pull/2901) | **Merged.** Clarified that a successful dry run leaves the worker sandbox unverified. The final head passed hosted CI. |
 | [Static verification docs (#2744)](https://github.com/openai/codex-security/pull/2744) | **Merged.** Clarified what static verification changes and which thread permissions the SDK uses. |
+| [Standard dry-run checkpoint (#2910)](https://github.com/openai/codex-security/pull/2910) | Clarified when a Standard scan first saves an incomplete draft. The [maintainer follow-up (#3022)](https://github.com/openai/codex-security/pull/3022) merged. |
 | [Markdown search coverage (#2879)](https://github.com/openai/codex-security/pull/2879) | Added repository search details to the Markdown report. The [maintainer follow-up (#2893)](https://github.com/openai/codex-security/pull/2893) merged with both original commits. |
 | [Windows scan-output diagnostics (#2890)](https://github.com/openai/codex-security/pull/2890) | Traced a missing path diagnostic and verified my change on Linux. The [merged SDK follow-up (#2896)](https://github.com/openai/codex-security/pull/2896) names the file blocking creation of the output directory. |
-| [Standard dry-run checkpoint (#2910)](https://github.com/openai/codex-security/pull/2910) | Explained when a Standard scan can first save an incomplete draft. The [maintainer follow-up (#3022)](https://github.com/openai/codex-security/pull/3022) merged December 9 after two maintainer approvals. |
 | [Safe token totals (#2757)](https://github.com/openai/codex-security/pull/2757) | Added checks for inexact token totals. The original tested tree passed all six offline Linux SDK shards. The [maintainer follow-up (#3025)](https://github.com/openai/codex-security/pull/3025) is open with two maintainer approvals on the current head and all 64 checks passing. |
 | [GPT-6.2 Sol pricing (#2774)](https://github.com/openai/codex-security/pull/2774) | Added the published pricing table and regression coverage. The [maintainer follow-up (#3021)](https://github.com/openai/codex-security/pull/3021) is open with two maintainer approvals on the current head; 55 checks passed and two were skipped. |
 
