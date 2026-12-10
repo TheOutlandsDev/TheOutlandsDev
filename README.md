@@ -12,6 +12,15 @@
 
 I build local software for reporting, source review, and operating systems people can maintain themselves. I also publish independent Codex research, self-hosting reference systems, and game development projects.
 
+## Start here
+
+- **Open-source contributions:** [OpenAI work index](docs/CODEX-RESEARCH.md#upstream-outcomes) · [Co-authored Codex Security SDK pricing fix](https://github.com/openai/codex-security/commit/1d639158aee98518985abc59be31e2e8c0eda44f)
+- **Local AI and infrastructure:** [Agent Workbench](https://github.com/TheOutlandsDev/outlands-agent-workbench) · [Workspace Blueprint](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint)
+- **Apps and developer tools:** [Workfloor](https://github.com/TheOutlandsDev/workfloor) · [Public Tools catalog](https://theoutlandsdev.github.io/outlands-public-tools/)
+- **Games and modding:** [Game projects and setup guides](#game-projects)
+
+[Browse the project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) or [see all public repositories](https://github.com/TheOutlandsDev?tab=repositories).
+
 ## Codex research
 
 I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. As of December 10, 2026, I’ve opened **13 upstream PRs**. Two merged directly, three are open for review, one is a draft, and seven closed with maintainer follow-ups. Four of those follow-ups merged.
