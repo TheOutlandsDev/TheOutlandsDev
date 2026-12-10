@@ -82,8 +82,8 @@ I build game systems, modding tools, and server recovery workflows. The project 
 
 | Project | What it does | Try it |
 | --- | --- | --- |
-| **Workfloor** | Reviews overdue work orders, shows the source records behind a report, and checks for inflated SQL counts. The demo uses invented manufacturing records. | [Browser demo](https://connor-oshea-outlands.thatrobotguy.chatgpt.site/demos/workfloor/) · [Source and setup](https://github.com/TheOutlandsDev/workfloor) |
-| **Code Atlas** | Maps selected project folders and opens source in read-only VS Code tabs. The project includes native Linux validation. | [Browser demo](https://connor-oshea-outlands.thatrobotguy.chatgpt.site/demos/code-atlas/) · [Source and setup](https://github.com/TheOutlandsDev/code-atlas) |
+| **Workfloor** | Reviews overdue work orders, shows the source records behind a report, and checks for inflated SQL counts. The demo uses invented manufacturing records. | [Browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/workfloor/) · [Source and setup](https://github.com/TheOutlandsDev/workfloor) |
+| **Code Atlas** | Maps selected project folders and opens source in read-only VS Code tabs. The project includes native Linux validation. | [Browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/code-atlas/) · [Source and setup](https://github.com/TheOutlandsDev/code-atlas) |
 | **Local Site Builder** | Builds a small website locally with a browser editor, separate draft and published content, and verified backup and restore. | [Maintained application](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/tools/local-site-builder) · [Standalone source and history](https://github.com/TheOutlandsDev/outlands-local-site-builder) |
 | **Portfolio Builder** | Turns structured project records into a portfolio PDF, offline HTML index, and evidence package. | [Maintained application](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/tools/portfolio-builder) · [Standalone source and history](https://github.com/TheOutlandsDev/outlands-portfolio-builder) |
 
@@ -93,7 +93,7 @@ I build game systems, modding tools, and server recovery workflows. The project 
 | --- | --- |
 | Browse reusable Python tools and complete local applications | [Browse the live tool catalog](https://theoutlandsdev.github.io/outlands-public-tools/) · [OUTLANDS Public Tools](https://github.com/TheOutlandsDev/outlands-public-tools) · [Complete tool catalog](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/catalog/generated/INDEX.md) |
 | Validate source, compare revisions, or run a reporting exercise | [Developer Workspace and SQL Report Workbench guide](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/START-HERE.md) |
-| See a local dashboard with invented CPU, memory, and network data | [Resource Monitor browser demo](https://connor-oshea-outlands.thatrobotguy.chatgpt.site/demos/resource-monitor/) |
+| See a local dashboard with invented CPU, memory, and network data | [Resource Monitor browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/resource-monitor/) |
 | Prepare a bounded source export with file selection and hash evidence | [Source Export Gate](https://github.com/TheOutlandsDev/source-export-gate) |
 | Verify that a backup restores the records you expect | [SQLite Backup and Restore Replay](https://github.com/TheOutlandsDev/sqlite-backup-restore-replay) |
 | Follow short, reproducible examples across categories | [Public tool workshops](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/workshops) · [Worked methods](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/methodology/worked-examples) |
@@ -105,7 +105,7 @@ I build game systems, modding tools, and server recovery workflows. The project 
 I'm Connor O'Shea, a **software developer and U.S. Army veteran with hands-on medical-device manufacturing experience**. My manufacturing background keeps me focused on clear workflows, reliable records, and making tools usable by the next person.
 
 <p align="center">
-  <a href="https://connor-oshea-outlands.thatrobotguy.chatgpt.site">Portfolio</a> ·
+  <a href="https://theoutlandsdev.thatrobotguy.chatgpt.site">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/connor-o-shea-281173254/">LinkedIn</a> ·
   <a href="https://bugcrowd.com/h/therobotguy">Bugcrowd</a> ·
   <a href="https://www.youtube.com/@TheOutlandsDev">YouTube</a> ·
