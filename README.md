@@ -28,19 +28,20 @@ I contribute to OpenAI’s Codex projects through source review, isolated reprod
 | Selected work | What I did |
 | --- | --- |
 | [Deep Scan dry-run status (#2901)](https://github.com/openai/codex-security/pull/2901) | **Merged.** Clarified that a successful dry run leaves the worker sandbox unverified. The final head passed hosted CI. |
-| [Static verification docs (#2744)](https://github.com/openai/codex-security/pull/2744) | **Merged.** Clarified what static verification changes and which thread permissions the SDK uses. |
+| [Static verification docs (#2744)](https://github.com/openai/codex-security/pull/2744) | **Merged.** Clarified what static verification changes and which thread permissions the SDK uses. The `npm-v0.11.0` source docs include the correction. [Tagged documentation](https://github.com/openai/codex-security/blob/npm-v0.11.0/sdk/typescript/docs/cli.md) |
 | [GPT-6.2 Sol pricing (#2774)](https://github.com/openai/codex-security/pull/2774) | Added published Standard pricing and regression coverage for direct GPT-6.2 Sol scans. The [maintainer follow-up (#3021)](https://github.com/openai/codex-security/pull/3021) merged on December 9, 2026, enabling SDK cost estimates and capped scans for the model. |
 | [Standard dry-run checkpoint (#2910)](https://github.com/openai/codex-security/pull/2910) | Clarified when a Standard scan first saves an incomplete draft. The [maintainer follow-up (#3022)](https://github.com/openai/codex-security/pull/3022) merged. |
 | [Markdown search coverage (#2879)](https://github.com/openai/codex-security/pull/2879) | Added repository search details to the Markdown report. The [maintainer follow-up (#2893)](https://github.com/openai/codex-security/pull/2893) merged with both original commits. |
 | [Windows scan-output diagnostics (#2890)](https://github.com/openai/codex-security/pull/2890) | Traced a missing path diagnostic and verified my change on Linux. The [merged SDK follow-up (#2896)](https://github.com/openai/codex-security/pull/2896) names the file blocking creation of the output directory. |
-| [Safe token totals (#2757)](https://github.com/openai/codex-security/pull/2757) | Added checks for inexact token totals. The original tested tree passed all six offline Linux SDK shards. The [maintainer follow-up (#3025)](https://github.com/openai/codex-security/pull/3025) remains open. Its current head `92250bc` has both hosted workflows passing; the two maintainer approvals were submitted before that latest head update. [Source CI](https://github.com/openai/codex-security/actions/runs/48344426288) · [Title check](https://github.com/openai/codex-security/actions/runs/48344426052) |
+| [Safe token totals (#2757)](https://github.com/openai/codex-security/pull/2757) | Added checks for inexact token totals. The original tested tree passed all six offline Linux SDK shards. The [maintainer follow-up (#3025)](https://github.com/openai/codex-security/pull/3025) remains open at `3e95ecb`. Both hosted checks passed on the earlier head `92250bc`, and both recorded maintainer approvals predate that head. [Source CI](https://github.com/openai/codex-security/actions/runs/48344426288) · [Title check](https://github.com/openai/codex-security/actions/runs/48344426052) |
 
 ### Selected PR reviews
 
 - I flagged invalid YAML and a mismatch between the description and how the Action resolved the proxy version. I retested the author's correction offline with unset, pinned, and range inputs. [Codex Action #174](https://github.com/openai/codex-action/pull/174#issuecomment-7080375385)
 - I proposed a regression for conflicting Python pins. The author added it, and I verified offline that it catches a version being assigned despite conflicting pins. [Codex Security #2875](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
+- I verified the five-second output-drain timeout after the direct child exits using a fake CLI offline on Linux. [Action v1.15](https://github.com/openai/codex-action/tree/v1.15) · [Maintainer fix (#183)](https://github.com/openai/codex-action/pull/183)
 
-The [OpenAI work index](docs/CODEX-RESEARCH.md) tracks **22 pull requests and 60 issue references** and links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
+The [OpenAI work index](docs/CODEX-RESEARCH.md) tracks **24 pull requests and 60 issue references** and links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 
