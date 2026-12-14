@@ -25,7 +25,7 @@ I also confirmed that fixes for eight issues I investigated merged upstream.
 | [Installer PATH quoting (#60494)](https://github.com/openai/codex/issues/60494) | [Escape shell metacharacters in PATH entries](https://github.com/openai/codex/pull/62055) |
 | [Abandoned Git temp directories (#60615)](https://github.com/openai/codex/issues/60615) | [Reclaim temporary trusted Git repositories](https://github.com/openai/codex/pull/61180) |
 | [Linux workbench result recovery (#2934)](https://github.com/openai/codex-security/issues/2934) | [Offer recovery when a stopped scan loses its report (#2939)](https://github.com/openai/codex-security/pull/2939) |
-| [Trivy and Endor evidence URLs (#3608)](https://github.com/openai/codex-security/issues/3608) | [Validate scanner evidence URLs (#3639)](https://github.com/openai/codex-security/pull/3639) |
+| [Trivy and Endor evidence URLs (#3608)](https://github.com/openai/codex-security/issues/3608) | [Validate scanner evidence URLs (#3639)](https://github.com/openai/codex-security/pull/3639) · [Follow-up for Tenzai, Wiz, and Inspector (#3776)](https://github.com/openai/codex-security/pull/3776) |
 
 I’ve also reviewed and tested other contributors’ pull requests.
 
@@ -77,7 +77,7 @@ I’ve also reviewed and tested other contributors’ pull requests.
 
 I independently investigate Codex reliability and security behavior using source review and isolated, synthetic tests. My public issue work includes:
 
-- [Linux workbench result recovery (#2934)](https://github.com/openai/codex-security/issues/2934): reproduced that the workbench hid **Recover results** when `report.md` was absent even though saved artifacts could rebuild it. I independently passed eight focused Linux recovery tests. [PR #2939](https://github.com/openai/codex-security/pull/2939) merged on December 13, 2026; the maintainer verified byte-for-byte report restoration and that changed sealed findings kept recovery hidden. My evidence covers renderer logic and offline recovery, not an isolated live UI run.
+- [Linux workbench result recovery (#2934)](https://github.com/openai/codex-security/issues/2934): reproduced that the workbench hid **Recover results** when `report.md` was absent even though saved artifacts could rebuild it. All eight focused offline Linux tests passed on PR head `37b12ff` and again on [merged commit `5f58064`](https://github.com/openai/codex-security/commit/5f58064efbe5208d78579016bdfc337e1827b1e0). The maintainer also verified byte-for-byte report restoration and that changed sealed findings kept recovery hidden. Release inclusion and live UI behavior remain unverified.
 - [Guardian policy refresh diagnostics (#64736)](https://github.com/openai/codex/issues/64736). The existing integration test on `acd1a379` confirmed a generic host-facing error when a thread rejected a refresh. Both focused tests passed offline with a local diagnostics patch based on `bda8fc3c`. In the invalid-fallback case, the identified thread retained its previous policy and revision. In the suspended-refresh case, the error identified only the rejecting thread while the other thread applied the update. The evidence covers the core API on Linux.
 - [Git-backed plugin refresh latency (#58885)](https://github.com/openai/codex/issues/58885): measured the delay and compared a local Linux candidate fix with unpatched current main.
 - [Loaded-thread MCP endpoint retention (#58060)](https://github.com/openai/codex/issues/58060): reproduced stale and missing `codex_tui` registrations in offline Codex 0.167.0 tests, with explicit recovery limits.
@@ -118,7 +118,7 @@ Each entry links to the public discussion. I opened the items marked **Opened**.
 | Issue | Work |
 | --- | --- |
 | [#2934](https://github.com/openai/codex-security/issues/2934) The Linux workbench hides **Recover results** when a stopped scan is missing `report.md` | Opened; closed completed after [PR #2939](https://github.com/openai/codex-security/pull/2939) merged |
-| [#3608](https://github.com/openai/codex-security/issues/3608) Trivy and Endor imports keep evidence URLs that ArmorCode rejects | Independent six-case offline verification; closed after my [PR #3639](https://github.com/openai/codex-security/pull/3639) merged |
+| [#3608](https://github.com/openai/codex-security/issues/3608) Trivy and Endor imports keep evidence URLs that ArmorCode rejects | Independently verified six offline cases and opened [#3639](https://github.com/openai/codex-security/pull/3639) for Trivy and Endor. [behradmoeini’s #3776](https://github.com/openai/codex-security/pull/3776) extended validation to Tenzai, Wiz, and Inspector and closed the issue. |
 | [#2878](https://github.com/openai/codex-security/issues/2878) Markdown exploitability reports omit repository search coverage details | Opened; closed completed after [PR #2893](https://github.com/openai/codex-security/pull/2893) merged |
 | [#2575](https://github.com/openai/codex-security/issues/2575) Document a model-free preflight for the actual Deep Scan worker sandbox | Discussion |
 
