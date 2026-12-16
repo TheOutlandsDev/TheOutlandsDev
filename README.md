@@ -10,6 +10,15 @@
 
 # Connor O'Shea · OUTLANDS Dev Lab
 
+## Selected OpenAI contributions
+
+- **Released · Codex Security.** I clarified that a successful Deep Scan dry run does not verify the worker sandbox. [My PR #2901](https://github.com/openai/codex-security/pull/2901) · [v0.13.0 release](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0)
+- **Regression tests adopted · Codex Security.** I proposed three recovery test cases that Sylvester Kaczmarek added to his fix, released in v0.13.0. [Maintainer acknowledgment](https://github.com/openai/codex-security/pull/2867#issuecomment-7349494959) · [Tagged tests](https://github.com/openai/codex-security/blob/npm-v0.13.0/plugins/codex-security/tests/test_partial_coverage_projection.py#L147-L173)
+- **Independently verified · Codex CLI.** I retested the maintainer’s piped-input fix on a Linux prerelease. The fix shipped in stable v0.178.0. [My retest](https://github.com/openai/codex/issues/60999#issuecomment-7710820002) · [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.178.0)
+- **Open for review · OpenAI Cookbook.** I updated a fine-tuning notebook so malformed rows reach validation instead of crashing the preview. Ten malformed-input checks and one valid control passed offline across the two edited cells. [My PR #3465](https://github.com/openai/openai-cookbook/pull/3465)
+
+[See the full OpenAI contribution index](https://github.com/TheOutlandsDev/TheOutlandsDev/blob/main/docs/CODEX-RESEARCH.md)
+
 I build local software for reporting, source review, and operating systems people can maintain themselves. I also publish independent Codex research, self-hosting reference systems, and game development projects.
 
 ## Start here
