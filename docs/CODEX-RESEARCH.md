@@ -166,7 +166,7 @@ Each entry links to the public discussion. I opened the items marked **Opened**.
 | [#61029](https://github.com/openai/codex/issues/61029) Cannot assign a newly started empty thread to a project | Discussion |
 | [#61023](https://github.com/openai/codex/issues/61023) Fuzzy search session can complete before its final results notification | Discussion |
 | [#61013](https://github.com/openai/codex/issues/61013) codex exec resume starts a new thread when the session name is not found | Discussion |
-| [#60999](https://github.com/openai/codex/issues/60999) codex exec resume and fork silently drop piped stdin when given a prompt | Discussion |
+| [#60999](https://github.com/openai/codex/issues/60999) Piped input dropped by `codex exec resume` and `fork` when given an explicit prompt | Independently verified the maintainer’s fix offline on Linux x64 with `0.178.0-alpha.5`. The fix is listed in stable `0.178.0`. [Public retest](https://github.com/openai/codex/issues/60999#issuecomment-7710820002) · [Stable release notes](https://github.com/openai/codex/releases/tag/rust-v0.178.0) |
 | [#60967](https://github.com/openai/codex/issues/60967) gitDiffToRemote inherits display settings that make patches non-applicable | Discussion |
 | [#60965](https://github.com/openai/codex/issues/60965) gitDiffToRemote returns a non-applicable patch for tracked binary changes | Discussion |
 | [#60940](https://github.com/openai/codex/issues/60940) Adding a marketplace discards other entries in a TOML inline table | Discussion |
