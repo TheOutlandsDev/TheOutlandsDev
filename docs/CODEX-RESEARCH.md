@@ -8,7 +8,7 @@ This is my public record of independent work across Codex, Codex Security, Codex
 
 ## OpenAI repository contributions
 
-This index covers **25 pull requests and 61 issue references**. As of December 14, 2026, I’ve opened 14 PRs. Four merged directly, two are open for review, one is a draft, and seven closed with maintainer follow-ups.
+I list the pull requests I opened separately from reviews and independent tests. Each entry links to the upstream work and notes what happened next when known.
 
 ### Upstream outcomes
 
