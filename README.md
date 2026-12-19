@@ -45,7 +45,7 @@ I contribute to OpenAI’s Codex projects through source review, isolated reprod
 | [Standard dry-run checkpoint (#2910)](https://github.com/openai/codex-security/pull/2910) | Clarified when a Standard scan first saves an incomplete draft. The [maintainer follow-up (#3022)](https://github.com/openai/codex-security/pull/3022) merged. |
 | [Markdown search coverage (#2879)](https://github.com/openai/codex-security/pull/2879) | Added repository search details to the Markdown report. The [maintainer follow-up (#2893)](https://github.com/openai/codex-security/pull/2893) merged with both original commits. |
 | [Windows scan-output diagnostics (#2890)](https://github.com/openai/codex-security/pull/2890) | Traced a missing path diagnostic and verified my change on Linux. The [merged SDK follow-up (#2896)](https://github.com/openai/codex-security/pull/2896) names the file blocking creation of the output directory. |
-| [Safe token totals (#2757)](https://github.com/openai/codex-security/pull/2757) | Added checks for inexact token totals. The original tested tree passed all six offline Linux SDK shards. The [maintainer follow-up (#3025)](https://github.com/openai/codex-security/pull/3025) remains open at `a068d4c`; its current title and PR-edit workflows pass. |
+| [Safe token totals (#2757)](https://github.com/openai/codex-security/pull/2757) | I proposed overflow checks and [verified six focused Linux cases](https://github.com/openai/codex-security/pull/3025#issuecomment-7626311453) on Michael D’Angelo’s broader follow-up, which closed. TangoEnSkai’s [merged fix (#3974)](https://github.com/openai/codex-security/pull/3974) follows the narrower direction from that discussion and rejects unsafe input-plus-output totals. |
 
 ### Selected PR reviews
 
