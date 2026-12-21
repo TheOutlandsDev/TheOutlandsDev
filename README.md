@@ -12,7 +12,7 @@
 
 ## Selected OpenAI contributions
 
-- **Released · Codex Security.** I clarified that a successful Deep Scan dry run does not verify the worker sandbox. [My PR #2901](https://github.com/openai/codex-security/pull/2901) · [v0.13.0 release](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0)
+- **Released · Codex Security 0.14.0.** The [official release notes](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0) credit @TheOutlandsDev for my [approval-policy diagnostic (#2891)](https://github.com/openai/codex-security/pull/2891) and [scanner evidence URL validation (#3639)](https://github.com/openai/codex-security/pull/3639).
 - **Regression tests adopted · Codex Security.** I proposed three recovery test cases that Sylvester Kaczmarek added to his fix, released in v0.13.0. [PR author’s acknowledgment](https://github.com/openai/codex-security/pull/2867#issuecomment-7349494959) · [Tagged tests](https://github.com/openai/codex-security/blob/npm-v0.13.0/plugins/codex-security/tests/test_partial_coverage_projection.py#L147-L173)
 - **Independently verified · Codex CLI.** I retested the maintainer’s piped-input fix on a Linux prerelease. The fix shipped in stable v0.178.0. [My retest](https://github.com/openai/codex/issues/60999#issuecomment-7710820002) · [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.178.0)
 - **Open for review · OpenAI Cookbook.** I updated a fine-tuning notebook so malformed rows reach validation instead of crashing the preview. Ten malformed-input checks and one valid control passed offline across the two edited cells. [My PR #3465](https://github.com/openai/openai-cookbook/pull/3465)
