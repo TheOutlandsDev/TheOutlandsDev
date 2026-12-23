@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/outlands-dev-lab-banner.jpg" alt="OUTLANDS Dev Lab. A netrunner stands at the foot of a red digital wall." width="100%"></p>
 
 <p align="center">
+  <a href="#selected-openai-contributions">OpenAI contributions</a> ·
+  <a href="#outlands-dev-lab--one-engineering-ecosystem">System map</a> ·
   <a href="#codex-research">Codex research</a> ·
   <a href="#outlands-projects">OUTLANDS projects</a> ·
   <a href="#game-projects">Game projects</a> ·
@@ -9,6 +11,8 @@
 </p>
 
 # Connor O'Shea · OUTLANDS Dev Lab
+
+Software engineer building a connected ecosystem of AI-assisted development, reliable applications, and distributed infrastructure. Independent OpenAI contributor and U.S. Army veteran.
 
 ## Selected OpenAI contributions
 
@@ -21,7 +25,44 @@
 
 [See the full OpenAI contribution index](https://github.com/TheOutlandsDev/TheOutlandsDev/blob/main/docs/CODEX-RESEARCH.md)
 
-I build local software for reporting, source review, and operating systems people can maintain themselves. I also publish independent Codex research, self-hosting reference systems, and game development projects.
+## OUTLANDS Dev Lab — one engineering ecosystem
+
+OUTLANDS is my independent engineering lab for building reliable, AI-assisted software on infrastructure I own. Its projects explore the full development and operations lifecycle: distributed infrastructure, developer access, AI-assisted coding, applications, observability, testing and recovery.
+
+I develop the components separately so their interfaces, failure modes and validation evidence can be understood and reused. Working applications, portable replays, and research prototypes have different levels of maturity; the common architecture is a direction, not a claim that every repository is already deployed or integrated.
+
+### How the pieces fit together
+
+The map below shows the **conceptual architecture and engineering feedback loop**, not the current live deployment or verified runtime connections.
+
+```mermaid
+flowchart TD
+    A["Infrastructure and access<br/>Linux nodes · K3s direction · private workspace"] -.-> B["Developer workflow<br/>Dev Phone · Code Atlas · Agent Workbench"]
+    B -.-> C["Applications and workloads<br/>Workflow Lab · Workfloor · public tools · games"]
+    C -.-> D["Reliability and evidence<br/>telemetry · tests · backup and recovery"]
+    D -.-> B
+    E["Foundational research<br/>Rust protocol · resource-control models"] -.-> A
+    D -.-> F["Upstream contributions<br/>reproducible OpenAI reports and fixes"]
+```
+
+| Layer | Representative components | Engineering focus |
+| --- | --- | --- |
+| Infrastructure and resource management | [Private Workspace Blueprint](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint), [Resource Pool Control Plane](https://github.com/TheOutlandsDev/resource-pool-control-plane), [Container Resource Governor](https://github.com/TheOutlandsDev/container-resource-governor) | Private access, workload admission, resource limits and maintenance drain; reference implementations and replays. |
+| Developer access and AI workflows | [Dev Phone](https://github.com/TheOutlandsDev/outlands-dev-phone), [Code Atlas](https://github.com/TheOutlandsDev/code-atlas), [Agent Workbench](https://github.com/TheOutlandsDev/outlands-agent-workbench), [Codex Completion Relay](https://github.com/TheOutlandsDev/codex-completion-relay) | Local and remote development, source navigation, reviewable changes, and completion-event research. The relay demonstrates a mock wake, not native Dot delivery. |
+| Applications and reusable tools | [Workflow Lab](https://github.com/TheOutlandsDev/workflow-lab), [Workflow Dashboard](https://github.com/TheOutlandsDev/workflow-dashboard), [Workfloor](https://github.com/TheOutlandsDev/workfloor), [Public Tools](https://github.com/TheOutlandsDev/outlands-public-tools) | Full-stack workflows, SQL/reporting, application state, reusable tools and explicit data contracts. |
+| Reliability and evidence | [Incident Ledger](https://github.com/TheOutlandsDev/steven-incident-ledger), [SQLite backup and restore](https://github.com/TheOutlandsDev/sqlite-backup-restore-replay), [Telemetry privacy replay](https://github.com/TheOutlandsDev/service-telemetry-privacy-replay), [Source Export Gate](https://github.com/TheOutlandsDev/source-export-gate) | Reproducible evidence, failure handling, safe exports, and recovery checks. |
+| Foundational research | [OUTLANDS Protocol](https://github.com/TheOutlandsDev/outlands-protocol), [Learning System Explorer](https://github.com/TheOutlandsDev/learning-system-explorer) | Rust state transitions, consensus, storage and peer-session research; tools to explore systems and their relationships. |
+| Operational workloads | [Game Tools](https://github.com/TheOutlandsDev/outlands-game-tools), [Game projects](#game-projects) | Deployment, compatibility, server management, monitoring and recovery using practical workloads. |
+
+### Distributed systems and operational engineering
+
+I am extending the local-first lab toward a multi-node Linux environment using K3s. The planned public cluster repository will document the three-node topology, workload placement, network boundaries, resource management, observability and recovery. My emphasis is on reproducible experiments rather than assuming a successful installation establishes resilience.
+
+The next validation targets are concurrent workloads, namespace and resource isolation, recovery from node or service loss, and measurable workload behavior under contention. A small self-hosted lab is a useful environment to study these patterns; it is not equivalent to production multi-tenant cloud scale or a high-availability SaaS deployment.
+
+For examples of the evidence methodology, [Workflow Lab](https://github.com/TheOutlandsDev/workflow-lab) has a connected browser → API → disposable PostgreSQL replay, and [Resource Pool Control Plane](https://github.com/TheOutlandsDev/resource-pool-control-plane) demonstrates synthetic capacity admission and maintenance drain. Each project's validation record defines the actual tested scope.
+
+[Explore the full project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) · [Tool-to-system relationships](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/TOOL-TO-SYSTEM-MAP.md) · [OpenAI contribution evidence](docs/CODEX-RESEARCH.md)
 
 ## Start here
 
