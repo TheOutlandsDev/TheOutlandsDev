@@ -16,7 +16,7 @@ Software engineer building a connected ecosystem of AI-assisted development, rel
 
 ## Selected OpenAI contributions
 
-- **Merged · Codex Security dashboard (#4255).** I authored a fix to preserve the scrolled Details viewport when delayed worker events arrive, with Michael D’Angelo as co-author of the final merged commit. [Merged PR](https://github.com/openai/codex-security/pull/4255) · [Commit](https://github.com/openai/codex-security/commit/46232456574ceaf6d387cc1f3163dc8e731e4bdf)
+- **Released · Codex Security 0.17.0 (#4255).** I authored a fix to preserve the scrolled Details viewport when delayed worker events arrive, with Michael D’Angelo as co-author of the final merged commit. [Merged PR](https://github.com/openai/codex-security/pull/4255) · [Commit](https://github.com/openai/codex-security/commit/46232456574ceaf6d387cc1f3163dc8e731e4bdf) · [Named release credit](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0).
 
 - **Released · Codex Security 0.14.0.** The [official release notes](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0) credit @TheOutlandsDev for my [approval-policy diagnostic (#2891)](https://github.com/openai/codex-security/pull/2891) and [scanner evidence URL validation (#3639)](https://github.com/openai/codex-security/pull/3639).
 - **Regression tests adopted · Codex Security.** I proposed three recovery test cases that Sylvester Kaczmarek added to his fix, released in v0.13.0. [PR author’s acknowledgment](https://github.com/openai/codex-security/pull/2867#issuecomment-7349494959) · [Tagged tests](https://github.com/openai/codex-security/blob/npm-v0.13.0/plugins/codex-security/tests/test_partial_coverage_projection.py#L147-L173)

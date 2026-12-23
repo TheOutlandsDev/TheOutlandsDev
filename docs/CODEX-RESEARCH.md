@@ -12,7 +12,7 @@ I list the pull requests I opened separately from reviews and independent tests.
 
 ### Upstream outcomes
 
-- **Merged · Codex Security dashboard (#4255).** I authored a fix to preserve the scrolled Details viewport when delayed worker events arrive, with Michael D’Angelo as co-author of the final merged commit. [Merged PR](https://github.com/openai/codex-security/pull/4255) · [Commit](https://github.com/openai/codex-security/commit/46232456574ceaf6d387cc1f3163dc8e731e4bdf)
+- **Released · Codex Security 0.17.0 (#4255).** I authored a fix to preserve the scrolled Details viewport when delayed worker events arrive, with Michael D’Angelo as co-author of the final merged commit. [Merged PR](https://github.com/openai/codex-security/pull/4255) · [Commit](https://github.com/openai/codex-security/commit/46232456574ceaf6d387cc1f3163dc8e731e4bdf) · [Named release credit](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0).
 
 My Codex Security PRs for [Deep Scan dry runs (#2901)](https://github.com/openai/codex-security/pull/2901), [static verification docs (#2744)](https://github.com/openai/codex-security/pull/2744), [approval-policy diagnostics (#2891)](https://github.com/openai/codex-security/pull/2891), and [scanner evidence URL validation (#3639)](https://github.com/openai/codex-security/pull/3639) merged. I also verified that all 14 original commit SHAs appear across the seven maintainer follow-up PRs. The entries below link each original PR to where the work continued. The official [Codex Security 0.14.0 release notes](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0) credit me (@TheOutlandsDev) for #2891 and #3639.
 
