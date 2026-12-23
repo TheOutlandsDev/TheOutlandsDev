@@ -75,7 +75,7 @@ For examples of the evidence methodology, [Workflow Lab](https://github.com/TheO
 
 ## Codex research
 
-I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. As of December 14, 2026, I’ve opened **14 upstream PRs**. Four merged directly, two are open for review, one is a draft, and seven closed with maintainer follow-ups. Four of those follow-ups merged.
+I contribute to OpenAI’s Codex projects through source review, isolated reproductions, regression tests, and upstream patches. The [contribution index](docs/CODEX-RESEARCH.md) tracks current outcomes and attribution.
 
 | Selected work | What I did |
 | --- | --- |
@@ -96,7 +96,7 @@ I contribute to OpenAI’s Codex projects through source review, isolated reprod
 - I proposed a regression for conflicting Python pins. The author added it, and I verified offline that it catches a version being assigned despite conflicting pins. [Codex Security #2875](https://github.com/openai/codex-security/pull/2875#issuecomment-7337866811)
 - I verified the five-second output-drain timeout after the direct child exits using a fake CLI offline on Linux. [Action v1.15](https://github.com/openai/codex-action/tree/v1.15) · [Maintainer fix (#183)](https://github.com/openai/codex-action/pull/183)
 
-The [OpenAI work index](docs/CODEX-RESEARCH.md) tracks **25 pull requests and 61 issue references** and links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
+The [OpenAI work index](docs/CODEX-RESEARCH.md) links to test evidence and [verified upstream outcomes](docs/CODEX-RESEARCH.md#upstream-outcomes).
 
 ## OUTLANDS projects
 
