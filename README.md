@@ -23,6 +23,8 @@ Software engineer building a connected ecosystem of AI-assisted development, rel
 - **Independently verified · Codex CLI.** I retested the maintainer’s piped-input fix on a Linux prerelease. The fix shipped in stable v0.178.0. [My retest](https://github.com/openai/codex/issues/60999#issuecomment-7710820002) · [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.178.0)
 - **Released · Codex Security 0.15.0.** I co-authored two CLI reporting fixes that explain incomplete repository searches and keep unresolved evidence failures visible. [#2894 merge](https://github.com/openai/codex-security/commit/55e6eac0c69da52a885ee2c740a56704c34ff9db) · [#2895 merge](https://github.com/openai/codex-security/commit/71f06bc75faffc492dd477e7750d430ea3ae760d) · [0.15.0 release](https://github.com/openai/codex-security/releases/tag/npm-v0.15.0)
 
+- **Authored draft · OpenAI Evals (#1880).** I authored a fix restoring the standard `TypeError` for unsupported JSON values while retaining genuine cycle errors. Eleven focused offline tests passed; hosted CI and merge remain pending. [Draft PR](https://github.com/openai/evals/pull/1880).
+
 [See the full OpenAI contribution index](https://github.com/TheOutlandsDev/TheOutlandsDev/blob/main/docs/CODEX-RESEARCH.md)
 
 ## OUTLANDS Dev Lab — one engineering ecosystem
