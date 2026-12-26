@@ -58,7 +58,7 @@ flowchart TD
 
 ### Distributed systems and operational engineering
 
-I am extending the local-first lab toward a multi-node Linux environment using K3s. The planned public cluster repository will document the three-node topology, workload placement, network boundaries, resource management, observability and recovery. My emphasis is on reproducible experiments rather than assuming a successful installation establishes resilience.
+The [Blueprint Start Here index](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/main/docs/START-HERE.md#learn-the-k3s-setup) introduces a fictional three-node fleet. The [SPT and Fika guide](https://github.com/TheOutlandsDev/outlands-spt-k3s) and [DayZ guide](https://github.com/TheOutlandsDev/outlands-dayz-k3s) show two workload placement, persistence, and recovery patterns on K3s.
 
 The next validation targets are concurrent workloads, namespace and resource isolation, recovery from node or service loss, and measurable workload behavior under contention. A small self-hosted lab is a useful environment to study these patterns; it is not equivalent to production multi-tenant cloud scale or a high-availability SaaS deployment.
 
@@ -69,7 +69,7 @@ For examples of the evidence methodology, [Workflow Lab](https://github.com/TheO
 ## Start here
 
 - **Open-source contributions:** [OpenAI work index](docs/CODEX-RESEARCH.md#upstream-outcomes) · [Co-authored Codex Security SDK pricing fix](https://github.com/openai/codex-security/commit/1d639158aee98518985abc59be31e2e8c0eda44f)
-- **Local AI and infrastructure:** [Agent Workbench](https://github.com/TheOutlandsDev/outlands-agent-workbench) · [Workspace Blueprint](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint)
+- **Build or try infrastructure:** [Blueprint Start Here](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/main/docs/START-HERE.md) · [Agent Workbench](https://github.com/TheOutlandsDev/outlands-agent-workbench)
 - **Apps and developer tools:** [Workfloor](https://github.com/TheOutlandsDev/workfloor) · [Public Tools catalog](https://theoutlandsdev.github.io/outlands-public-tools/)
 - **Games and modding:** [Game projects and setup guides](#game-projects)
 
