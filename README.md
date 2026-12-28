@@ -16,7 +16,7 @@
 
 Full-stack software engineer and U.S. Army veteran building practical applications, developer tools, AI-assisted workflows and self-hosted infrastructure. Independent OpenAI contributor. OUTLANDS Dev Lab is my personal engineering lab, where I design, test, operate and document original systems.
 
-[Portfolio](https://theoutlandsdev.thatrobotguy.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/connor-o-shea-281173254/) · [YouTube](https://www.youtube.com/@TheOutlandsDev) · [Public project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md)
+[Explore the OUTLANDS Blueprint](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint) · [Portfolio](https://theoutlandsdev.thatrobotguy.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/connor-o-shea-281173254/) · [YouTube](https://www.youtube.com/@TheOutlandsDev) · [Public project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md)
 
 ## Selected OpenAI contributions
 
