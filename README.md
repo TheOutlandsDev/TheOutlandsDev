@@ -2,17 +2,21 @@
 
 <p align="center">
   <a href="#selected-openai-contributions">OpenAI contributions</a> ·
-  <a href="#outlands-dev-lab--one-engineering-ecosystem">System map</a> ·
+  <a href="#outlands-dev-lab--one-engineering-ecosystem">The lab</a> ·
+  <a href="#start-here">Start here</a> ·
   <a href="#codex-research">Codex research</a> ·
-  <a href="#outlands-projects">OUTLANDS projects</a> ·
-  <a href="#game-projects">Game projects</a> ·
-  <a href="#applications-and-tools">Applications and tools</a> ·
+  <a href="#outlands-projects">Projects</a> ·
+  <a href="#game-projects">Game hosting</a> ·
+  <a href="#watch-outlands">Videos</a> ·
+  <a href="#applications-and-tools">Apps and tools</a> ·
   <a href="#about-and-links">About</a>
 </p>
 
 # Connor O'Shea · OUTLANDS Dev Lab
 
-Software engineer building a connected ecosystem of AI-assisted development, reliable applications, and distributed infrastructure. Independent OpenAI contributor and U.S. Army veteran.
+Full-stack software engineer and U.S. Army veteran building practical applications, developer tools, AI-assisted workflows and self-hosted infrastructure. Independent OpenAI contributor. OUTLANDS Dev Lab is my personal engineering lab, where I design, test, operate and document original systems.
+
+[Portfolio](https://theoutlandsdev.thatrobotguy.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/connor-o-shea-281173254/) · [YouTube](https://www.youtube.com/@TheOutlandsDev) · [Public project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md)
 
 ## Selected OpenAI contributions
 
@@ -32,51 +36,44 @@ Software engineer building a connected ecosystem of AI-assisted development, rel
 
 ## OUTLANDS Dev Lab — one engineering ecosystem
 
-OUTLANDS is my independent engineering lab for building reliable, AI-assisted software on infrastructure I own. Its projects explore the full development and operations lifecycle: distributed infrastructure, developer access, AI-assisted coding, applications, observability, testing and recovery.
+OUTLANDS connects my work across software engineering, AI, private infrastructure, reliability and creative projects. I build systems on infrastructure I own, use games and fictional workloads to exercise real operational problems, and publish reusable source, examples and documentation rather than live private configurations.
 
-I develop the components separately so their interfaces, failure modes and validation evidence can be understood and reused. Working applications, portable replays, and research prototypes have different levels of maturity; the common architecture is a direction, not a claim that every repository is already deployed or integrated.
+### What is real, and what is research?
 
-### How the pieces fit together
+| Area | Evidence and current direction |
+| --- | --- |
+| **Self-hosted Linux / K3s lab** | A three-node Linux cluster has hosted SPT/Fika and DayZ workloads. Public hosting guides explain repeatable placement, persistent state, access and rollback. Cross-node availability and disaster recovery are separate validation goals; this is not a production HA claim. |
+| **Developer workflows** | Code Atlas, the Android Dev Phone and Agent Workbench provide distinct developer interfaces. The workbench operates on project copies and produces reviewable patches; the completion relay is a mock-wake prototype. |
+| **Full-stack applications** | Workfloor, Workflow Lab, Workflow Dashboard and Local Site Builder cover real application contracts using fictional records, local databases and reproducible demonstrations. |
+| **Reusable tools and research** | Original tools, synthetic replays, model-evaluation fixtures and protocol code are published with their own test scope. Documented integrations are not assumed to be deployed. |
 
-The map below shows the **conceptual architecture and engineering feedback loop**, not the current live deployment or verified runtime connections.
+### Architecture and engineering feedback loop
+
+This is the lab's **logical system map**, not a diagram of private network routes, credentials, machine identities or live services.
 
 ```mermaid
 flowchart TD
-    A["Infrastructure and access<br/>Linux nodes · K3s direction · private workspace"] -.-> B["Developer workflow<br/>Dev Phone · Code Atlas · Agent Workbench"]
-    B -.-> C["Applications and workloads<br/>Workflow Lab · Workfloor · public tools · games"]
-    C -.-> D["Reliability and evidence<br/>telemetry · tests · backup and recovery"]
-    D -.-> B
-    E["Foundational research<br/>Rust protocol · resource-control models"] -.-> A
-    D -.-> F["Upstream contributions<br/>reproducible OpenAI reports and fixes"]
+    A["Private infrastructure<br/>Linux · K3s · authorized access"] --> B["Developer tools<br/>Dev Phone · Code Atlas · Agent Workbench"]
+    A --> C["Workloads<br/>Apps · Game servers · Experiments"]
+    C --> D["Reliability workflows<br/>Metrics · Tests · Backups · Recovery"]
+    D --> B
+    B -.-> E["Public reference systems<br/>Synthetic examples · Replays · Documentation"]
+    D -.-> E
 ```
 
-| Layer | Representative components | Engineering focus |
-| --- | --- | --- |
-| Infrastructure and resource management | [Private Workspace Blueprint](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint), [Resource Pool Control Plane](https://github.com/TheOutlandsDev/resource-pool-control-plane), [Container Resource Governor](https://github.com/TheOutlandsDev/container-resource-governor) | Private access, workload admission, resource limits and maintenance drain; reference implementations and replays. |
-| Developer access and AI workflows | [Dev Phone](https://github.com/TheOutlandsDev/outlands-dev-phone), [Code Atlas](https://github.com/TheOutlandsDev/code-atlas), [Agent Workbench](https://github.com/TheOutlandsDev/outlands-agent-workbench), [Codex Completion Relay](https://github.com/TheOutlandsDev/codex-completion-relay) | Local and remote development, source navigation, reviewable changes, and completion-event research. The relay demonstrates a mock wake, not native Dot delivery. |
-| Applications and reusable tools | [Workflow Lab](https://github.com/TheOutlandsDev/workflow-lab), [Workflow Dashboard](https://github.com/TheOutlandsDev/workflow-dashboard), [Workfloor](https://github.com/TheOutlandsDev/workfloor), [Public Tools](https://github.com/TheOutlandsDev/outlands-public-tools) | Full-stack workflows, SQL/reporting, application state, reusable tools and explicit data contracts. |
-| Reliability and evidence | [Incident Ledger](https://github.com/TheOutlandsDev/steven-incident-ledger), [SQLite backup and restore](https://github.com/TheOutlandsDev/sqlite-backup-restore-replay), [Telemetry privacy replay](https://github.com/TheOutlandsDev/service-telemetry-privacy-replay), [Source Export Gate](https://github.com/TheOutlandsDev/source-export-gate) | Reproducible evidence, failure handling, safe exports, and recovery checks. |
-| Foundational research | [OUTLANDS Protocol](https://github.com/TheOutlandsDev/outlands-protocol), [Learning System Explorer](https://github.com/TheOutlandsDev/learning-system-explorer) | Rust state transitions, consensus, storage and peer-session research; tools to explore systems and their relationships. |
-| Operational workloads | [Game Tools](https://github.com/TheOutlandsDev/outlands-game-tools), [Game projects](#game-projects) | Deployment, compatibility, server management, monitoring and recovery using practical workloads. |
-
-### Distributed systems and operational engineering
-
-The [Blueprint Start Here index](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/main/docs/START-HERE.md#learn-the-k3s-setup) introduces a fictional three-node fleet. The [SPT and Fika guide](https://github.com/TheOutlandsDev/outlands-spt-k3s) and [DayZ guide](https://github.com/TheOutlandsDev/outlands-dayz-k3s) show two workload placement, persistence, and recovery patterns on K3s.
-
-The next validation targets are concurrent workloads, namespace and resource isolation, recovery from node or service loss, and measurable workload behavior under contention. A small self-hosted lab is a useful environment to study these patterns; it is not equivalent to production multi-tenant cloud scale or a high-availability SaaS deployment.
-
-For examples of the evidence methodology, [Workflow Lab](https://github.com/TheOutlandsDev/workflow-lab) has a connected browser → API → disposable PostgreSQL replay, and [Resource Pool Control Plane](https://github.com/TheOutlandsDev/resource-pool-control-plane) demonstrates synthetic capacity admission and maintenance drain. Each project's validation record defines the actual tested scope.
-
-[Explore the full project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) · [Tool-to-system relationships](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/TOOL-TO-SYSTEM-MAP.md) · [OpenAI contribution evidence](docs/CODEX-RESEARCH.md)
+[Full project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) · [Tool-to-system relationships](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/TOOL-TO-SYSTEM-MAP.md) · [OpenAI contribution evidence](docs/CODEX-RESEARCH.md)
 
 ## Start here
 
-- **Open-source contributions:** [OpenAI work index](docs/CODEX-RESEARCH.md#upstream-outcomes) · [Co-authored Codex Security SDK pricing fix](https://github.com/openai/codex-security/commit/1d639158aee98518985abc59be31e2e8c0eda44f)
-- **Build or try infrastructure:** [Blueprint Start Here](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/main/docs/START-HERE.md) · [Agent Workbench](https://github.com/TheOutlandsDev/outlands-agent-workbench)
-- **Apps and developer tools:** [Workfloor](https://github.com/TheOutlandsDev/workfloor) · [Public Tools catalog](https://theoutlandsdev.github.io/outlands-public-tools/)
-- **Games and modding:** [Game projects and setup guides](#game-projects)
+| I want to… | Where to start |
+| --- | --- |
+| Explore original applications and developer tools | [Public Tools catalog](https://github.com/TheOutlandsDev/outlands-public-tools) · [Interface showcase](assets/SHOWCASE.md) |
+| Build a private workspace | [Private Workspace Blueprint](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/main/docs/START-HERE.md) |
+| Host co-op SPT/Fika or DayZ | [SPT/Fika on K3s](https://github.com/TheOutlandsDev/outlands-spt-k3s) · [DayZ on K3s](https://github.com/TheOutlandsDev/outlands-dayz-k3s) |
+| Watch the games behind the engineering | [Our videos](#watch-outlands) · [TheOutlandsDev YouTube](https://www.youtube.com/@TheOutlandsDev) |
+| Explore real upstream work | [OpenAI work index](docs/CODEX-RESEARCH.md#upstream-outcomes) · [Co-authored Codex Security SDK pricing fix](https://github.com/openai/codex-security/commit/1d639158aee98518985abc59be31e2e8c0eda44f) |
 
-[Browse the project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) or [see all public repositories](https://github.com/TheOutlandsDev?tab=repositories).
+[Browse all public repositories](https://github.com/TheOutlandsDev?tab=repositories).
 
 ## Codex research
 
@@ -105,75 +102,97 @@ The [OpenAI work index](docs/CODEX-RESEARCH.md) links to test evidence and [veri
 
 ## OUTLANDS projects
 
-These projects cover self-hosting, local AI development, mobile development, and protocol engineering. Each project links to its setup or research evidence.
+### Infrastructure, access and AI-assisted development
 
-| Project | What it does | Start here |
+| Project | What it does | Source / evidence |
 | --- | --- | --- |
-| **Private Workspace Blueprint** | Shows how to assemble a private app hub with Homepage, Docker, and Tailscale. Runnable examples cover owner and reader roles, state, recovery, and OIDC with a fake provider. | [Build guide](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint) |
-| **Container Resource Governor** | Replays a container CPU policy that raises priority for active workloads, lowers it after an idle cooldown, and protects workloads when telemetry is stale or missing. The demo uses fictional activity. | [Run the replay](https://github.com/TheOutlandsDev/container-resource-governor) |
-| **Agent Workbench** | Provides a browser workspace for running an opted-in local coding workflow against a project copy, inspecting the diff, and downloading a patch for review. | [Invented demo and setup](https://github.com/TheOutlandsDev/outlands-agent-workbench) |
-| **Dev Phone** | Documents an Android development console that runs small programs locally and connects to an existing development PC. Includes acceptance evidence from one evaluated phone. | [Source and method](https://github.com/TheOutlandsDev/outlands-dev-phone) |
-| **OUTLANDS Protocol** | An original Rust reference implementation for studying account transitions, consensus, storage, and peer sessions. Published as research source. | [Component map and checks](https://github.com/TheOutlandsDev/outlands-protocol) |
+| **Private Workspace Blueprint** | A public learning guide for a private app hub, owner/reader boundaries, state and recovery. | [Start here](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/main/docs/START-HERE.md) |
+| **Resource Pool Control Plane** | Synthetic capacity admission, leases and maintenance drain. | [Seeded replay](https://github.com/TheOutlandsDev/resource-pool-control-plane) |
+| **Container Resource Governor** | Portable CPU-priority policy demonstration using a simulated clock and adapter. | [Run the replay](https://github.com/TheOutlandsDev/container-resource-governor) |
+| **Agent Workbench** | Local browser workspace, bounded project copies, explicit configuration and patch review. | [Source and setup](https://github.com/TheOutlandsDev/outlands-agent-workbench) |
+| **Dev Phone** | Android development console and Outlands-branded interface; see the project’s version-specific acceptance and rollback records. | [Project](https://github.com/TheOutlandsDev/outlands-dev-phone) · [Screenshots](https://github.com/TheOutlandsDev/outlands-dev-phone/blob/main/docs/OUTLANDS-SCREENSHOTS.md) |
+| **Code Atlas** | VS Code project maps, source browsing and syntax/validation navigation. | [Source and setup](https://github.com/TheOutlandsDev/code-atlas) · [Native Linux evidence](https://github.com/TheOutlandsDev/code-atlas/blob/main/docs/native-acceptance.md) |
+| **Codex Completion Relay** | Independent completion-event and mock-wake research; no native Dot delivery claimed. | [Prototype and limits](https://github.com/TheOutlandsDev/codex-completion-relay) |
+| **OUTLANDS Protocol** | Rust account-state, consensus, storage and peer-session research; no deployed network or production wallet. | [Implementation and validation scope](https://github.com/TheOutlandsDev/outlands-protocol) |
+
+### Reliability, model evaluation and evidence
+
+These are small, inspectable tools and reproducible examples, not claims that all components run together in production.
+
+| Focus | Projects |
+| --- | --- |
+| **Data integrity and recovery** | [SQLite Backup/Restore](https://github.com/TheOutlandsDev/sqlite-backup-restore-replay) · [Service Backup Coverage](https://github.com/TheOutlandsDev/service-backup-coverage-replay) · [Pi Archive Receipt](https://github.com/TheOutlandsDev/pi-archive-receipt) |
+| **Observability and incident records** | [Service Telemetry Privacy](https://github.com/TheOutlandsDev/service-telemetry-privacy-replay) · [Incident Ledger](https://github.com/TheOutlandsDev/steven-incident-ledger) |
+| **Review and change evidence** | [Source Export Gate](https://github.com/TheOutlandsDev/source-export-gate) · [Coding Jobs Receipt](https://github.com/TheOutlandsDev/coding-jobs-receipt-replay) |
+| **AI/model research and educational tools** | [Retrieval Quality Evaluator](https://github.com/TheOutlandsDev/retrieval-quality-evaluator) · [GGUF Metadata Replay](https://github.com/TheOutlandsDev/gguf-metadata-replay) · [Learning System Explorer](https://github.com/TheOutlandsDev/learning-system-explorer) |
 
 ## Game projects
 
-I build game systems, modding tools, and server recovery workflows. The project guides explain the required game versions, third-party dependencies, and which workflows have been tested.
+Game hosting is one of the ways I test real systems: deployment, mod compatibility, updates, player state, performance, and recovery. Public code and reference guides are separate from private live configurations. Each project requires the appropriate authorized game and third-party dependencies.
 
-### Mods and player setups
+### Host and play
 
-| Project | What it does | Start here |
+| Project | What it does | Source / guide |
 | --- | --- | --- |
-| **OUTLANDS SPT** | Provides matching Client and SelfHost setup, update helpers, and headless diagnostics for a compatible SPT installation. | [Compatibility and setup](https://github.com/TheOutlandsDev/outlands-spt-modpack) |
-| **OUTLANDS BO2** | Adds private multiplayer setup, native bots, and progression features, with platform-specific validation. | [Project guide](https://github.com/TheOutlandsDev/outlands-bo2-mod) |
-| **GAMMA Clear Sky Warfare** | Adds campaign presets and optional addons, with a separate experimental co-op launcher and Story workshop. | [Choose a test track](https://github.com/TheOutlandsDev/gamma-clearsky-warfare) |
-| **IW4x Bot Warfare Extras** | Adds bot behaviors and presets along with a local learning-file trainer. | [Setup and commands](https://github.com/TheOutlandsDev/iw4x-bot-warfare-extras) |
-| **State of Decay 2 QOL** | Collects experimental setup recipes for first-person play, storage, recruitment, and other quality-of-life changes. | [Setup and compatibility](https://github.com/TheOutlandsDev/outlands-state-of-decay-2-qol) |
+| **OUTLANDS SPT** | Co-op Tarkov against AI with matching Client and SelfHost setup, mods and update helpers. | [Compatibility and setup](https://github.com/TheOutlandsDev/outlands-spt-modpack) · [K3s hosting guide](https://github.com/TheOutlandsDev/outlands-spt-k3s) |
+| **DayZ on K3s** | Single-writer dedicated-server hosting with persistence, route and recovery boundaries. | [Hosting guide](https://github.com/TheOutlandsDev/outlands-dayz-k3s) |
+| **OUTLANDS BO2** | Private multiplayer, native bots, progression and container-hosting documentation. | [Project guide](https://github.com/TheOutlandsDev/outlands-bo2-mod) |
+| **GAMMA Clear Sky Warfare** | Optional campaign additions, separate experimental co-op launcher and Story workshop. | [Choose a test track](https://github.com/TheOutlandsDev/gamma-clearsky-warfare) |
+| **HOOD Mods** | Original GDScript modules for shops, jobs and neighborhoods; Steam Workshop releases. | [Source](https://github.com/TheOutlandsDev/hood-mods) · [Workshop collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3854084744) |
+| **IW4x Bot Warfare Extras** | Original bot presets and a local learning-file trainer for a pinned baseline. | [Setup and commands](https://github.com/TheOutlandsDev/iw4x-bot-warfare-extras) |
+| **State of Decay 2 QOL** | Experimental setup recipes for first-person play, storage and recruitment; gameplay checks remain version-specific. | [Setup and limits](https://github.com/TheOutlandsDev/outlands-state-of-decay-2-qol) |
+| **OUTLANDS Game Tools** | Diagnostic applications, save utilities, original SPT modules and synthetic examples. | [Choose a tool](https://github.com/TheOutlandsDev/outlands-game-tools) |
+| **OUTLANDS WoW** | Source and operations kit for rebuilding Living Azeroth, not an active server claim. | [Source kit](https://github.com/TheOutlandsDev/outlands-wow) |
+| **Over The Top: WWI Server Manager** | Dedicated-server lifecycle, health checks, campaign checkpoint and recovery tools. | [Manager source](https://github.com/TheOutlandsDev/outlands-ott-wwi-server-manager) |
 
-### Game operations and reusable tools
+### Watch OUTLANDS
 
-| Project | What it does | Start here |
-| --- | --- | --- |
-| **OUTLANDS Game Tools** | Collects diagnostics, save utilities, and original SPT modules. The fictional LTX example can be run without a game installed. | [Choose a tool](https://github.com/TheOutlandsDev/outlands-game-tools) |
-| **OUTLANDS WoW** | Preserves gameplay modules, database changes, and an operations kit for rebuilding the Living Azeroth server. Includes isolated reconstruction and recovery evidence. | [Source kit and rebuild path](https://github.com/TheOutlandsDev/outlands-wow) |
-| **Over The Top: WWI Server Manager** | Provides dedicated-server lifecycle controls, campaign checkpoints, health checks, and recovery and rollback tools. | [Manager source and guide](https://github.com/TheOutlandsDev/outlands-ott-wwi-server-manager) |
+[**TheOutlandsDev on YouTube**](https://www.youtube.com/@TheOutlandsDev) — cinematic, voice-chat-free SPT co-op gameplay, highlights, and setup guides. See the mods and self-hosted systems behind the footage in our [SPT project](https://github.com/TheOutlandsDev/outlands-spt-modpack).
+
+| Full raids | Sniper highlights | Close-quarters firefights |
+| :---: | :---: | :---: |
+| [![Woods raid screenshot](https://raw.githubusercontent.com/TheOutlandsDev/outlands-spt-modpack/main/videos/media/raid-09.jpg)](https://www.youtube.com/playlist?list=PLegkel_OBITA) | [![Woods thermal gameplay screenshot](https://raw.githubusercontent.com/TheOutlandsDev/outlands-spt-modpack/main/videos/media/raid-10.jpg)](https://www.youtube.com/playlist?list=PLE20A7szbYjk) | [![Reserve gameplay screenshot](https://raw.githubusercontent.com/TheOutlandsDev/outlands-spt-modpack/main/videos/media/raid-12.jpg)](https://www.youtube.com/playlist?list=PLS41kVi9mYbg) |
+
+- [Woods — featured gameplay](https://youtu.be/UAT6SpR1Ag0)
+- [Windows Client + SelfHost setup guide (public package 0.5.14)](https://youtu.be/1yRBzH8Gy5M). Check the [current setup and versions](https://github.com/TheOutlandsDev/outlands-spt-modpack) before installing.
+- [Browse episodes by map and original raid series](https://github.com/TheOutlandsDev/outlands-spt-modpack/blob/main/videos/README.md)
+
+Follow the channel for new gameplay and project walkthroughs. Joining the maintained private server requires approval; public repositories and videos do not grant access.
 
 ## Applications and tools
 
 ### Try an application
 
-| Project | What it does | Try it |
+| Project | What it does | Explore |
 | --- | --- | --- |
-| **Workfloor** | Reviews overdue work orders, shows the source records behind a report, and checks for inflated SQL counts. The demo uses invented manufacturing records. | [Browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/workfloor/) · [Source and setup](https://github.com/TheOutlandsDev/workfloor) |
-| **Code Atlas** | Maps selected project folders and opens source in read-only VS Code tabs. The project includes native Linux validation. | [Browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/code-atlas/) · [Source and setup](https://github.com/TheOutlandsDev/code-atlas) |
-| **Local Site Builder** | Builds a small website locally with a browser editor, separate draft and published content, and verified backup and restore. | [Maintained application](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/tools/local-site-builder) · [Standalone source and history](https://github.com/TheOutlandsDev/outlands-local-site-builder) |
-| **Portfolio Builder** | Turns structured project records into a portfolio PDF, offline HTML index, and evidence package. | [Maintained application](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/tools/portfolio-builder) · [Standalone source and history](https://github.com/TheOutlandsDev/outlands-portfolio-builder) |
+| **Workfloor** | Manufacturing and SQL reporting workbench using entirely invented records. Trace overdue orders, check join inflation and verify restore receipts. | [Source and setup](https://github.com/TheOutlandsDev/workfloor) · [Browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/workfloor/) |
+| **Workflow Lab** | Synthetic React/TypeScript, API and relational database workflows; draft estimates, revisions, conflict and failure handling. | [Source and learning exercise](https://github.com/TheOutlandsDev/workflow-lab) |
+| **Workflow Dashboard** | Local task dashboard using a Python API, SQLite and browser UI; fictional replay. | [Source and replay](https://github.com/TheOutlandsDev/workflow-dashboard) |
+| **Code Atlas** | Visual source and project navigation for VS Code, with native Linux and separate fictional UI evidence. | [Browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/code-atlas/) · [Verified source and setup](https://github.com/TheOutlandsDev/code-atlas) |
+| **Local Site Builder** | Local block editor, explicit draft/publish and backup/restore workflows. | [Maintained application](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/tools/local-site-builder) · [Standalone history](https://github.com/TheOutlandsDev/outlands-local-site-builder) |
+| **Portfolio Builder** | Builds offline HTML, PDF and checked evidence ZIP from structured project records. | [Maintained application](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/tools/portfolio-builder) · [Standalone history](https://github.com/TheOutlandsDev/outlands-portfolio-builder) |
 
-### Find a tool or worked example
+### Public tools and worked examples
 
-| I want to… | Where to start |
+The [OUTLANDS Public Tools collection](https://github.com/TheOutlandsDev/outlands-public-tools) brings together reusable tools, applications, installable components and reproducible workshops. The [76-tool install bundle](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/integrations/public-tools-bundle-76/START-HERE.md) includes selectable Python tools and published component contracts. Each tool has its own validation boundary.
+
+| What you want to do | Start here |
 | --- | --- |
-| Browse reusable Python tools and complete local applications | [Browse the live tool catalog](https://theoutlandsdev.github.io/outlands-public-tools/) · [OUTLANDS Public Tools](https://github.com/TheOutlandsDev/outlands-public-tools) · [Complete tool catalog](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/catalog/generated/INDEX.md) |
-| Validate source, compare revisions, or run a reporting exercise | [Developer Workspace and SQL Report Workbench guide](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/START-HERE.md) |
-| See a local dashboard with invented CPU, memory, and network data | [Resource Monitor browser demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/resource-monitor/) |
-| Prepare a bounded source export with file selection and hash evidence | [Source Export Gate](https://github.com/TheOutlandsDev/source-export-gate) |
-| Verify that a backup restores the records you expect | [SQLite Backup and Restore Replay](https://github.com/TheOutlandsDev/sqlite-backup-restore-replay) |
-| Follow short, reproducible examples across categories | [Public tool workshops](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/workshops) · [Worked methods](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/methodology/worked-examples) |
+| Browse tools | [Catalog](https://theoutlandsdev.github.io/outlands-public-tools/) · [Source catalog](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/catalog/generated/INDEX.md) |
+| Review source, compare revisions or work through SQL examples | [Developer Workspace and SQL Report Workbench](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/START-HERE.md) |
+| Inspect fictional resource telemetry | [Resource Monitor demo](https://theoutlandsdev.thatrobotguy.chatgpt.site/demos/resource-monitor/) · [Actual interface screenshots and limits](assets/SHOWCASE.md) |
+| Learn from demonstrations rather than production data | [Public workshops](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/workshops) · [Worked examples](https://github.com/TheOutlandsDev/outlands-public-tools/tree/main/methodology/worked-examples) |
 
-[See the application download references, platform checks, and case notes](docs/APPLICATION-NOTES.md).
+[Application downloads and validation notes](docs/APPLICATION-NOTES.md) · [Full project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md).
 
 ## About and links
 
-I'm Connor O'Shea, a **software developer and U.S. Army veteran with hands-on medical-device manufacturing experience**. My manufacturing background keeps me focused on clear workflows, reliable records, and making tools usable by the next person.
+I'm Connor O'Shea, a full-stack software engineer and U.S. Army veteran with experience in medical-device manufacturing, workflow engineering and debugging. OUTLANDS Dev Lab is where I apply that background to independent software, AI-assisted development, operational engineering and creative projects. My aim is to make systems reliable, understandable and useful to the people who run them.
 
-<p align="center">
-  <a href="https://theoutlandsdev.thatrobotguy.chatgpt.site">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/connor-o-shea-281173254/">LinkedIn</a> ·
-  <a href="https://bugcrowd.com/h/therobotguy">Bugcrowd</a> ·
-  <a href="https://www.youtube.com/@TheOutlandsDev">YouTube</a> ·
-  <a href="https://www.linkedin.com/in/connor-o-shea-281173254/details/featured/">Case studies</a> ·
-  <a href="https://github.com/TheOutlandsDev/TheOutlandsDev/blob/main/assets/SHOWCASE.md">Interface demos</a>
-</p>
+- **Code and evidence:** [GitHub](https://github.com/TheOutlandsDev?tab=repositories) · [Project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) · [Interface demos](assets/SHOWCASE.md)
+- **Portfolio and career:** [Portfolio](https://theoutlandsdev.thatrobotguy.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/connor-o-shea-281173254/) · [Featured case studies](https://www.linkedin.com/in/connor-o-shea-281173254/details/featured/)
+- **Community and creative work:** [YouTube](https://www.youtube.com/@TheOutlandsDev) · [HOOD Workshop collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3854084744) · [Bugcrowd](https://bugcrowd.com/h/therobotguy)
 
-[Browse the project map](https://github.com/TheOutlandsDev/outlands-public-tools/blob/main/docs/PROJECT-MAP.md) for relationships between repositories. For a setup question, bug, or idea, open an issue in the relevant project with the version and a small example.
+For a bug, setup question or idea, open an issue in the relevant project and include a version, expected behavior and small reproducible example. Private environments, live credentials and personal or employer data stay separate from public examples.
 
 <sub>Original work is developed with AI assistance. Each repository documents its own license, upstream credits and validation scope.</sub>
