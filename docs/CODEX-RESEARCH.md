@@ -8,16 +8,20 @@ This is my public record of independent work across OpenAI repositories, includi
 
 ## Current public participation index
 
-**Snapshot: December 27, 2026 (UTC).** This deduplicated public GitHub participation index spans **323 issues and pull requests across 24 OpenAI repositories**: 109 open issues, 90 open PRs, 49 merged PRs, 43 closed-unmerged PRs, and 32 closed issues. These are unique public discussion targets, not counts of commits, comments, or authored fixes. Five of the merged PRs were opened by me; the other merged PRs record review or discussion participation, not claims of authorship or attribution. Some closed issues did not result in a fix.
+**Snapshot: December 28, 2026 (UTC).** This deduplicated public GitHub participation index spans **354 issues and pull requests across 26 OpenAI repositories**: 117 open issues, 103 open PRs, 51 merged PRs, 46 closed-unmerged PRs, and 37 closed issues. These are unique public discussion targets, not counts of commits, comments, or authored fixes. Five of the merged PRs were opened by me; the other merged PRs record review or discussion participation, not claims of authorship or attribution. Some closed issues did not result in a fix.
 
-Scope: public GitHub search in the `openai` organization for `author:TheOutlandsDev`, `commenter:TheOutlandsDev`, and (for PRs) `reviewed-by:TheOutlandsDev`, unioned and deduplicated by repository + number. Open issue search was split by creation date to avoid the 100-result cap. Merged PRs were separately cross-checked with `is:merged`. The search returned 319 distinct targets; four additional direct comments were verified on their exact PR pages ([Apps SDK Examples #256](https://github.com/openai/openai-apps-sdk-examples/pull/256#issuecomment-8099490633), [Python SDK #3880](https://github.com/openai/openai-python/pull/3880#issuecomment-8098636481), [CLIP #550](https://github.com/openai/CLIP/pull/550#issuecomment-8004333613), [Cookbook #3446](https://github.com/openai/openai-cookbook/pull/3446#issuecomment-8120811716), posted after the search snapshot). This snapshot does not enumerate inaccessible, deleted, unindexed, private, or otherwise unreturned records; it is not a count of all commits. The existing detailed evidence below preserves historical links, including maintainer follow-ups and previously recorded discussions not returned by the current direct-participation search. A discussion listing establishes participation, not a successful fix; the [upstream outcomes](#upstream-outcomes) section records evidence of specific results.
+Scope: the previous December 27 search-based snapshot contained 323 distinct targets. This incremental refresh retains all prior rows, adds 31 independently verified direct participation targets, and updates six verified state transitions. It is a verified incremental index, not an exhaustive new historical census; other states reflect their previous audit. Public author/commenter/reviewer searches and exact public comment receipts are the basis of the index. This snapshot does not enumerate inaccessible, deleted, unindexed, private, or otherwise unreturned records; it is not a count of all commits. The existing detailed evidence preserves historical links, including maintainer follow-ups and previously recorded discussions not returned by the direct-participation search. Historical test receipts retain the conditions and limits at the time they were recorded. A discussion listing establishes participation, not a successful fix; the [upstream outcomes](#upstream-outcomes) section records evidence of specific results.
 
-### Open issues and pull requests (199)
+### Open issues and pull requests (220)
 
 | Repository | Public issue or PR | Participation | State at audit |
 | --- | --- | --- | --- |
+| `chz` | [#19](https://github.com/openai/chz/pull/19) Validate converted fields with opt-in runtime type checking · [Direct receipt](https://github.com/openai/chz/pull/19#issuecomment-8136009829) | Authored | Open PR |
+| `chz` | [#20](https://github.com/openai/chz/pull/20) Preserve ambiguous string sequences in Blueprint argv export · [Direct receipt](https://github.com/openai/chz/pull/20#discussion_r5069642385) | Authored | Open PR |
+| `chz` | [#21](https://github.com/openai/chz/pull/21) Preserve constructor return types in callback protocol checks | Authored | Open PR |
 | `CLIP` | [#550](https://github.com/openai/CLIP/pull/550) fix: rewind file pointer and handle AttributeError on JIT load fallback | Discussion | Open PR |
 | `CLIP` | [#556](https://github.com/openai/CLIP/pull/556) Validate nonpositive context lengths in clip.tokenize | Discussion | Open PR |
+| `CLIP` | [#557](https://github.com/openai/CLIP/pull/557) Close files after computing SHA256 in _download · [Direct receipt](https://github.com/openai/CLIP/pull/557#issuecomment-8120896649) | Discussion | Open PR |
 | `codex` | [#34321](https://github.com/openai/codex/issues/34321) codex plugin list reports installed, enabled for a plugin whose plugins/cache payload is missing, and the model sees none of its skills | Discussion | Open issue |
 | `codex` | [#55068](https://github.com/openai/codex/issues/55068) Plugin refresh error leaves orphaned marketplace-plugin-source clones and .tmp/git-* dirs (second unawaited refresh wave) | Discussion | Open issue |
 | `codex` | [#58060](https://github.com/openai/codex/issues/58060) Existing session retains dead codex_tui loopback endpoint while fresh sessions work (0.165.0) | Discussion | Open issue |
@@ -75,6 +79,7 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `codex` | [#68228](https://github.com/openai/codex/issues/68228) Standalone installer should ask before modifying shell startup files | Discussion | Open issue |
 | `codex` | [#68550](https://github.com/openai/codex/issues/68550) Make single-response cache drops diagnosable by recording continuation mode and fallback reason alongside token usage | Discussion | Open issue |
 | `codex` | [#68552](https://github.com/openai/codex/issues/68552) `--cd` accepts a regular file as the working directory, then every command fails with ENOTDIR | Discussion | Open issue |
+| `codex` | [#68587](https://github.com/openai/codex/issues/68587) codex exec --output-schema can silently run a second goal turn and exit 0 when it fails · [Direct receipt](https://github.com/openai/codex/issues/68587#issuecomment-8134407770) | Discussion | Open issue |
 | `codex` | [#68832](https://github.com/openai/codex/issues/68832) Document distinct codex exec --json failure event envelopes | Authored | Open issue |
 | `codex` | [#69511](https://github.com/openai/codex/issues/69511) TypeScript SDK can crash Node when Codex closes stdin during a prompt write | Discussion | Open issue |
 | `codex` | [#69619](https://github.com/openai/codex/issues/69619) Report the resolved permission profile in `command/exec` completion | Authored | Open issue |
@@ -114,6 +119,11 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `evals` | [#1864](https://github.com/openai/evals/pull/1864) Add unit tests for make_abc | Discussion | Open PR |
 | `evals` | [#1880](https://github.com/openai/evals/pull/1880) fix: raise TypeError for unsupported JSON encoder values | Authored | Open PR |
 | `evals` | [#1893](https://github.com/openai/evals/pull/1893) Stream nested JSONL files in iter_jsonls and get_jsonls | Discussion | Open PR |
+| `GABRIEL` | [#76](https://github.com/openai/GABRIEL/pull/76) fix: remove incomplete primary CSV after split save · [Direct receipt](https://github.com/openai/GABRIEL/pull/76#issuecomment-8136378123) | Discussion | Open PR |
+| `GABRIEL` | [#78](https://github.com/openai/GABRIEL/pull/78) fix: preserve quoted content when stripping JSON comments · [Direct receipt](https://github.com/openai/GABRIEL/pull/78#issuecomment-8136242755) | Discussion | Open PR |
+| `GABRIEL` | [#84](https://github.com/openai/GABRIEL/pull/84) Clean up incomplete embedding checkpoint parts after a failed write | Authored | Open PR |
+| `GABRIEL` | [#85](https://github.com/openai/GABRIEL/pull/85) Respect bound arguments in custom bulk embedding drivers | Authored | Open PR |
+| `GABRIEL` | [#86](https://github.com/openai/GABRIEL/pull/86) Normalize wrapped NumPy embedding vectors · [Direct receipt](https://github.com/openai/GABRIEL/pull/86#discussion_r5069663217) | Authored | Open PR |
 | `gpt-oss` | [#268](https://github.com/openai/gpt-oss/issues/268) Text generation default unlimited limit passes an invalid max_tokens value | Discussion | Open issue |
 | `gpt-oss` | [#274](https://github.com/openai/gpt-oss/pull/274) Use local rank for Responses Triton CUDA binding | Discussion | Open PR |
 | `gpt-oss` | [#276](https://github.com/openai/gpt-oss/pull/276) Parse Responses vLLM tensor parallel size as an integer | Discussion | Open PR |
@@ -130,6 +140,7 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `gpt-oss` | [#347](https://github.com/openai/gpt-oss/pull/347) python tool: keep stdout when the uv backend script fails | Discussion | Open PR |
 | `gpt-oss` | [#348](https://github.com/openai/gpt-oss/pull/348) docs: fix checkout paths for Metal and Triton installs | Discussion | Open PR |
 | `gpt-oss` | [#355](https://github.com/openai/gpt-oss/pull/355) Reuse wrapped lines when paginating the same browser page | Discussion | Open PR |
+| `gpt-oss` | [#369](https://github.com/openai/gpt-oss/pull/369) fix(evals): prevent false-positive AIME grading for comma-separated boxed answers · [Direct receipt](https://github.com/openai/gpt-oss/pull/369#issuecomment-8128672909) | Discussion | Open PR |
 | `harmony` | [#164](https://github.com/openai/harmony/pull/164) Align the Python requirement with the mandatory Pydantic dependency | Discussion | Open PR |
 | `harmony` | [#166](https://github.com/openai/harmony/pull/166) Fix union precedence for array items in rendered tool schemas | Discussion | Open PR |
 | `harmony` | [#168](https://github.com/openai/harmony/issues/168) StreamableParser.state is O(n) per read, so streaming loops that check it every token are O(n^2) | Discussion | Open issue |
@@ -137,20 +148,17 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `mle-bench` | [#167](https://github.com/openai/mle-bench/pull/167) Reject mismatched row counts in mean_average_precision_at_k | Discussion | Open PR |
 | `mle-bench` | [#171](https://github.com/openai/mle-bench/pull/171) Close agent run logs and keep workers running after log setup failures | Discussion | Open PR |
 | `mle-bench` | [#172](https://github.com/openai/mle-bench/pull/172) Reject non-finite competition scores during grading and validation | Discussion | Open PR |
+| `mle-bench` | [#182](https://github.com/openai/mle-bench/pull/182) Align UW-Madison grader rows by id and class · [Direct receipt](https://github.com/openai/mle-bench/pull/182#issuecomment-8122714587) | Discussion | Open PR |
 | `openai-agents-python` | [#6683](https://github.com/openai/openai-agents-python/issues/6683) TracingProcessor additions to avoid monkey-patching in OpenTelemetry instrumentation | Discussion | Open issue |
 | `openai-apps-sdk-examples` | [#256](https://github.com/openai/openai-apps-sdk-examples/pull/256) docs: align gallery prerequisites with the pinned toolchain | Discussion | Open PR |
 | `openai-apps-sdk-examples` | [#263](https://github.com/openai/openai-apps-sdk-examples/pull/263) fix(shopping-cart): add quantities without counting a replay twice | Discussion | Open PR |
 | `openai-apps-sdk-examples` | [#266](https://github.com/openai/openai-apps-sdk-examples/issues/266) useWidgetState overwrites a non-null default with null before the first host snapshot | Discussion | Open issue |
 | `openai-apps-sdk-examples` | [#267](https://github.com/openai/openai-apps-sdk-examples/pull/267) Reject punctuation-only planet names in the solar system example | Discussion | Open PR |
-| `openai-cookbook` | [#3420](https://github.com/openai/openai-cookbook/issues/3420) Cookbook proposal: When incident-triage agents should abstain | Discussion | Open issue |
-| `openai-cookbook` | [#3446](https://github.com/openai/openai-cookbook/pull/3446) Recover voice-tuning scorecards from incomplete assessments | Discussion | Open PR |
-| `openai-cookbook` | [#3565](https://github.com/openai/openai-cookbook/pull/3565) fix(gpt-5): read and write apply_patch files as UTF-8 | Discussion | Open PR |
-| `openai-cookbook` | [#3576](https://github.com/openai/openai-cookbook/pull/3576) Handle infinite values in CSV Insights summaries and histograms | Discussion | Open PR |
-| `openai-cookbook` | [#3593](https://github.com/openai/openai-cookbook/pull/3593) Fix simultaneous-speech durations in the duplex evaluation viewer | Discussion | Open PR |
-| `openai-cookbook` | [#3648](https://github.com/openai/openai-cookbook/pull/3648) Report truncated warehouse query results in the data analyst example | Discussion | Open PR |
 | `openai-dotnet` | [#1587](https://github.com/openai/openai-dotnet/issues/1587) Contributor and sample setup still prescribe .NET 10 while global.json requires .NET 11 | Discussion | Open issue |
+| `openai-go` | [#543](https://github.com/openai/openai-go/issues/543) Conversation API deviating from other declarations of metadata · [Direct receipt](https://github.com/openai/openai-go/issues/543#issuecomment-8134342198) | Discussion | Open issue |
 | `openai-go` | [#1357](https://github.com/openai/openai-go/issues/1357) SetExtraFields on multipart params silently drops non-string values and randomly drops string ones too | Discussion | Open issue |
 | `openai-go` | [#1427](https://github.com/openai/openai-go/issues/1427) VectorStoreFileBatchService.UploadAndPoll overwrites IDs reserved for the next batch when given a subslice | Discussion | Open issue |
+| `openai-node` | [#3272](https://github.com/openai/openai-node/issues/3272) ChatCompletionStream silently overwrites split function.name SSE deltas (contradicts openai-python) · [Direct receipt](https://github.com/openai/openai-node/issues/3272#issuecomment-8134133288) | Discussion | Open issue |
 | `openai-node` | [#3287](https://github.com/openai/openai-node/issues/3287) An error inside a 200 stream throws a base APIError with status undefined, so it can't be handled like the same HTTP error | Discussion | Open issue |
 | `openai-node` | [#3362](https://github.com/openai/openai-node/issues/3362) README: clarify that list page objects do not expose `_request_id` | Discussion | Open issue |
 | `openai-node` | [#3364](https://github.com/openai/openai-node/issues/3364) `top_logprobs` is nullable in `ModelResponseProperties` but not in `CreateModelResponseProperties` | Discussion | Open issue |
@@ -160,6 +168,10 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-node` | [#3370](https://github.com/openai/openai-node/pull/3370) fix(uploads): keep the image list stable once an edit starts streaming | Discussion | Open PR |
 | `openai-openapi` | [#585](https://github.com/openai/openai-openapi/issues/585) CompoundFilter and BetaCompoundFilter use $recursiveRef, which breaks their recursion under OpenAPI 3.1 | Discussion | Open issue |
 | `openai-openapi` | [#587](https://github.com/openai/openai-openapi/issues/587) OpenAIFile.purpose enum is missing `evals`, which CreateFileRequest accepts | Discussion | Open issue |
+| `openai-openapi` | [#593](https://github.com/openai/openai-openapi/issues/593) Realtime `response.create.input` schema changes: compatibility clarification · [Direct receipt](https://github.com/openai/openai-openapi/issues/593#issuecomment-8133910067) | Discussion | Open issue |
+| `openai-python` | [#1373](https://github.com/openai/openai-python/issues/1373) Inconsistent base_url behavior with module client and OpenAIClient · [Direct receipt](https://github.com/openai/openai-python/issues/1373#issuecomment-8134980874) | Discussion | Open issue |
+| `openai-python` | [#2486](https://github.com/openai/openai-python/issues/2486) Incomplete responses are not handled by `parse_response` when using Structured Output · [Direct receipt](https://github.com/openai/openai-python/issues/2486#issuecomment-8134853811) | Discussion | Open issue |
+| `openai-python` | [#3538](https://github.com/openai/openai-python/pull/3538) fix(streaming): return final response for incomplete and failed events · [Direct receipt](https://github.com/openai/openai-python/pull/3538#issuecomment-8133299084) | Discussion | Open PR |
 | `openai-python` | [#3590](https://github.com/openai/openai-python/pull/3590) fix(helpers): reshape 1-D float32 audio in LocalAudioPlayer | Discussion | Open PR |
 | `openai-python` | [#3616](https://github.com/openai/openai-python/pull/3616) fix(parse): run the request transform once in parse() | Discussion | Open PR |
 | `openai-python` | [#3709](https://github.com/openai/openai-python/pull/3709) fix(chat): handle out-of-order streamed choice indexes | Discussion | Open PR |
@@ -182,6 +194,10 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-python` | [#4558](https://github.com/openai/openai-python/pull/4558) Keep an existing file when a streaming download fails on the first read | Discussion | Open PR |
 | `openai-python` | [#4560](https://github.com/openai/openai-python/pull/4560) Keep preview edits out of recovered response text | Discussion | Open PR |
 | `openai-python` | [#4561](https://github.com/openai/openai-python/issues/4561) Internal removesuffix helper returns an empty string for an empty suffix | Authored | Open issue |
+| `openai-python` | [#4563](https://github.com/openai/openai-python/issues/4563) Chat Completions streaming counts the first token’s logprob twice when a choice arrives in a later chunk · [Direct receipt](https://github.com/openai/openai-python/issues/4563#issuecomment-8123635603) | Discussion | Open issue |
+| `openai-python` | [#4565](https://github.com/openai/openai-python/issues/4565) Chat Completions streaming emits incomplete arguments.done events when parallel tool calls interleave · [Direct receipt](https://github.com/openai/openai-python/issues/4565#issuecomment-8128020434) | Discussion | Open issue |
+| `openai-python` | [#4566](https://github.com/openai/openai-python/issues/4566) APIRemovedInV1 recommends `openai migrate` without a bundled CLI | Authored | Open issue |
+| `openai-quickstart-python` | [#101](https://github.com/openai/openai-quickstart-python/pull/101) Keep new file delete buttons disabled during batch uploads · [Direct receipt](https://github.com/openai/openai-quickstart-python/pull/101#issuecomment-8133046799) | Discussion | Open PR |
 | `openai-realtime-console` | [#566](https://github.com/openai/openai-realtime-console/issues/566) nodemon enters restart loop due to Vite-generated vite.config.*.timestamp-*.mjs files | Discussion | Open issue |
 | `openai-realtime-console` | [#577](https://github.com/openai/openai-realtime-console/pull/577) fix: allow retry after a failed Realtime session start | Discussion | Open PR |
 | `openai-realtime-console` | [#579](https://github.com/openai/openai-realtime-console/pull/579) fix: ignore unfinished palette calls before rendering or asking for feedback | Discussion | Open PR |
@@ -196,8 +212,10 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `simple-evals` | [#163](https://github.com/openai/simple-evals/pull/163) Preserve language and sampler names in the multilingual MMLU summary | Discussion | Open PR |
 | `simple-evals` | [#164](https://github.com/openai/simple-evals/pull/164) Avoid scoring the first letter of a word as a GPQA choice | Discussion | Open PR |
 | `simple-evals` | [#169](https://github.com/openai/simple-evals/pull/169) Batch HealthBench bootstrap means to reduce time and peak memory | Discussion | Open PR |
+| `swarm` | [#112](https://github.com/openai/swarm/pull/112) fix(core): preserve sender attribute in serialized message history · [Direct receipt](https://github.com/openai/swarm/pull/112#issuecomment-8133143841) | Discussion | Open PR |
 | `swarm` | [#120](https://github.com/openai/swarm/pull/120) Merge all streamed tool call fragments by index | Discussion | Open PR |
 | `swarm` | [#121](https://github.com/openai/swarm/pull/121) Preserve streamed delta fields after iteration resumes | Discussion | Open PR |
+| `swarm` | [#122](https://github.com/openai/swarm/pull/122) Inject context only into declared keyword-compatible tool parameters · [Direct receipt](https://github.com/openai/swarm/pull/122#issuecomment-8132902624) | Discussion | Open PR |
 | `tiktoken` | [#456](https://github.com/openai/tiktoken/issues/456) 0.12.0 no longer provides manylinux2014 wheels and breaks builds in AWS SAM Python 3.11 images(requires Rust compiler) | Discussion | Open issue |
 | `tiktoken` | [#613](https://github.com/openai/tiktoken/pull/613) Reset encoding discovery after interrupted plugin imports | Discussion | Open PR |
 | `tiktoken` | [#627](https://github.com/openai/tiktoken/pull/627) fix: allow local BPE dumps without blobfile | Discussion | Open PR |
@@ -215,8 +233,11 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `whisper` | [#2962](https://github.com/openai/whisper/pull/2962) fix(utils): handle segments without 'words' in get_start and get_end | Discussion | Open PR |
 | `whisper` | [#2980](https://github.com/openai/whisper/pull/2980) Skip word highlights that have zero duration at subtitle precision | Discussion | Open PR |
 | `whisper` | [#2981](https://github.com/openai/whisper/pull/2981) Preserve word boundaries around inline annotations in English transcripts | Discussion | Open PR |
+| `whisper` | [#2986](https://github.com/openai/whisper/pull/2986) Use str.translate for ASCII symbol removal in BasicTextNormalizer · [Direct receipt](https://github.com/openai/whisper/pull/2986#issuecomment-8121474315) | Discussion | Open PR |
+| `whisper` | [#2987](https://github.com/openai/whisper/pull/2987) Keep a number and a following ordinal separate in the English number normalizer · [Direct receipt](https://github.com/openai/whisper/pull/2987#issuecomment-8128211659) | Discussion | Open PR |
+| `whisper` | [#2988](https://github.com/openai/whisper/pull/2988) Preserve positive durations when formatting subtitle cues · [Direct receipt](https://github.com/openai/whisper/pull/2988#issuecomment-8128332627) | Discussion | Open PR |
 
-### Merged pull requests (49)
+### Merged pull requests (51)
 
 | Repository | Public issue or PR | Participation | State at audit |
 | --- | --- | --- | --- |
@@ -242,9 +263,11 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-cookbook` | [#3418](https://github.com/openai/openai-cookbook/pull/3418) fix: quote paths in generated Realtime eval README commands | Discussion | Merged PR |
 | `openai-cookbook` | [#3564](https://github.com/openai/openai-cookbook/pull/3564) Use UTF-8 when reading and writing document review reports | Discussion | Merged PR |
 | `openai-cookbook` | [#3573](https://github.com/openai/openai-cookbook/pull/3573) Retire archived recipes from the active Cookbook tree | Discussion | Merged PR |
+| `openai-cookbook` | [#3576](https://github.com/openai/openai-cookbook/pull/3576) Handle infinite values in CSV Insights summaries and histograms | Discussion | Merged PR |
 | `openai-cookbook` | [#3577](https://github.com/openai/openai-cookbook/pull/3577) Compare trimming and summarizing session history with a tested Agents SDK example | Discussion | Merged PR |
 | `openai-cookbook` | [#3583](https://github.com/openai/openai-cookbook/pull/3583) Replace the Image Evals notebook with tested Python runners that grade every output | Discussion | Merged PR |
 | `openai-cookbook` | [#3584](https://github.com/openai/openai-cookbook/pull/3584) Replace the Whisper migration notebook with four tested Python transcription workflows | Discussion | Merged PR |
+| `openai-cookbook` | [#3593](https://github.com/openai/openai-cookbook/pull/3593) Fix simultaneous-speech durations in the duplex evaluation viewer | Discussion | Merged PR |
 | `openai-cookbook` | [#3596](https://github.com/openai/openai-cookbook/pull/3596) Add a runnable report parity check to the Codex modernization guide | Discussion | Merged PR |
 | `openai-cookbook` | [#3603](https://github.com/openai/openai-cookbook/pull/3603) Find Slack teammates by real name and past the first 200 members | Discussion | Merged PR |
 | `openai-cookbook` | [#3604](https://github.com/openai/openai-cookbook/pull/3604) Match analyst memories on the note text only | Discussion | Merged PR |
@@ -270,7 +293,7 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-python` | [#4547](https://github.com/openai/openai-python/pull/4547) feat(api): show which project rate limits inherit organization defaults | Discussion | Merged PR |
 | `openai-quickstart-node` | [#145](https://github.com/openai/openai-quickstart-node/pull/145) Modernize the Node.js quickstart and migrate retired API examples | Discussion | Merged PR |
 
-### Closed issues and unmerged pull requests (75)
+### Closed issues and unmerged pull requests (83)
 
 | Repository | Public issue or PR | Participation | State at audit |
 | --- | --- | --- | --- |
@@ -311,6 +334,7 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-agents-python` | [#6853](https://github.com/openai/openai-agents-python/issues/6853) Concurrent resolve_computer() calls for the same (ComputerTool, RunContextWrapper) double-initialize and leak Computer instances | Discussion | Closed issue (completed) |
 | `openai-agents-python` | [#6885](https://github.com/openai/openai-agents-python/issues/6885) `apply_patch` rewrites every line ending to CRLF when a file has mixed line endings | Discussion | Closed issue (completed) |
 | `openai-agents-python` | [#7035](https://github.com/openai/openai-agents-python/pull/7035) fix(voice): Split streamed sentences at danda punctuation | Discussion | Closed PR (unmerged) |
+| `openai-agents-python` | [#7049](https://github.com/openai/openai-agents-python/issues/7049) function_tool drops docstring notes (`Important:`, `Note:`) and text after `Args:` from the tool description · [Direct receipt](https://github.com/openai/openai-agents-python/issues/7049#issuecomment-8123532421) | Discussion | Closed issue (completed) |
 | `openai-cookbook` | [#2570](https://github.com/openai/openai-cookbook/pull/2570) docs: clarify limitations of weighted-average embedding for long inputs | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#2982](https://github.com/openai/openai-cookbook/pull/2982) Fix repeated tool-call grading in realtime evals | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3143](https://github.com/openai/openai-cookbook/pull/3143) Fix embed() in Milvus and Zilliz notebooks for openai&gt;=1 | Discussion | Closed PR (unmerged) |
@@ -320,6 +344,8 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-cookbook` | [#3344](https://github.com/openai/openai-cookbook/issues/3344) Top-K evaluator reports perfect Precision@K for incomplete or duplicated results | Discussion | Closed issue (not planned) |
 | `openai-cookbook` | [#3378](https://github.com/openai/openai-cookbook/pull/3378) Fix stale Pinecone results in the Responses API notebook | Authored | Closed PR (unmerged) |
 | `openai-cookbook` | [#3405](https://github.com/openai/openai-cookbook/pull/3405) Port the Pinecone vector-database notebooks to the openai&gt;=1.0 client | Discussion | Closed PR (unmerged) |
+| `openai-cookbook` | [#3420](https://github.com/openai/openai-cookbook/issues/3420) Cookbook proposal: When incident-triage agents should abstain | Discussion | Closed issue (not planned) |
+| `openai-cookbook` | [#3446](https://github.com/openai/openai-cookbook/pull/3446) Recover voice-tuning scorecards from incomplete assessments | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3450](https://github.com/openai/openai-cookbook/pull/3450) Preserve empty metadata in parallel processor results | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3460](https://github.com/openai/openai-cookbook/pull/3460) docs: describe the archived DALL·E 3 examples without broken images | Authored | Closed PR (unmerged) |
 | `openai-cookbook` | [#3461](https://github.com/openai/openai-cookbook/pull/3461) docs: use the canonical evals guide link in the Promptfoo migration article | Authored | Closed PR (unmerged) |
@@ -330,14 +356,19 @@ Scope: public GitHub search in the `openai` organization for `author:TheOutlands
 | `openai-cookbook` | [#3553](https://github.com/openai/openai-cookbook/pull/3553) Guard against ZeroDivisionError in topk_eval for empty folders | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3556](https://github.com/openai/openai-cookbook/pull/3556) Preserve CSV identifiers across Realtime evals and the results viewer | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3557](https://github.com/openai/openai-cookbook/issues/3557) &#91;PROBLEM&#93; Prompt Caching 201 uses the Chat usage field for Responses and omits the discount assumption in §4.1 | Discussion | Closed issue (not planned) |
+| `openai-cookbook` | [#3565](https://github.com/openai/openai-cookbook/pull/3565) fix(gpt-5): read and write apply_patch files as UTF-8 | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3567](https://github.com/openai/openai-cookbook/pull/3567) fix(book_translation): read and write LaTeX files as UTF-8 | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3570](https://github.com/openai/openai-cookbook/pull/3570) Fix Weaviate client version constraints in notebooks | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3589](https://github.com/openai/openai-cookbook/pull/3589) Run the final memory and compaction workflow when RUN_AGENT is enabled | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3590](https://github.com/openai/openai-cookbook/pull/3590) Recognize CRLF closing fences in the retired model check | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3592](https://github.com/openai/openai-cookbook/pull/3592) docs: add bash language tags to command blocks in realtime evals READMEs | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3606](https://github.com/openai/openai-cookbook/pull/3606) Show the latest trace for a repeated run in the session list | Discussion | Closed PR (unmerged) |
+| `openai-cookbook` | [#3648](https://github.com/openai/openai-cookbook/pull/3648) Report truncated warehouse query results in the data analyst example | Discussion | Closed PR (unmerged) |
 | `openai-cookbook` | [#3746](https://github.com/openai/openai-cookbook/issues/3746) &#91;PROBLEM&#93; Voice evals count a matched tool call as unexpected when the result arrives separately | Discussion | Closed issue (completed) |
 | `openai-cookbook` | [#3750](https://github.com/openai/openai-cookbook/issues/3750) &#91;PROBLEM&#93; Adding 1 ms of silence can halve the reported voice agent interruption rate | Discussion | Closed issue (completed) |
+| `openai-cookbook` | [#3888](https://github.com/openai/openai-cookbook/issues/3888) &#91;PROBLEM&#93; Duplex voice tool grader treats distinct Telugu words as identical · [Direct receipt](https://github.com/openai/openai-cookbook/issues/3888#issuecomment-8123707898) | Discussion | Closed issue (completed) |
+| `openai-cookbook` | [#3899](https://github.com/openai/openai-cookbook/issues/3899) &#91;PROBLEM&#93; Realtime evals can overwrite the last turn’s score and rationale with a trace grade · [Direct receipt](https://github.com/openai/openai-cookbook/issues/3899#issuecomment-8124106698) | Discussion | Closed issue (completed) |
+| `openai-cookbook` | [#3915](https://github.com/openai/openai-cookbook/issues/3915) &#91;PROBLEM&#93; Moving one PCM sample between deltas can turn overlapping speech into a 0 ms response · [Direct receipt](https://github.com/openai/openai-cookbook/issues/3915#issuecomment-8127888340) | Discussion | Closed issue (completed) |
 | `openai-node` | [#3263](https://github.com/openai/openai-node/issues/3263) Streaming: an SSE block with `event:` but no `data:` throws "malformed server-sent event JSON" | Discussion | Closed issue (completed) |
 | `openai-node` | [#3320](https://github.com/openai/openai-node/issues/3320) ChatCompletionStream skips arguments.done when a tool call and finish_reason share a chunk | Discussion | Closed issue (completed) |
 | `openai-quickstart-node` | [#141](https://github.com/openai/openai-quickstart-node/pull/141) Retrieve completed batch output using its file ID | Discussion | Closed PR (unmerged) |
@@ -356,7 +387,11 @@ I list the pull requests I opened separately from reviews and independent tests.
 
 ### Upstream outcomes
 
-- **Open review · Cookbook #3446.** My [18 offline saved-scorecard checks](https://github.com/openai/openai-cookbook/pull/3446#issuecomment-8120811716) confirmed the proposed recovery skips truncated JSON but three valid-JSON shapes with missing or wrong-type fields still stop rebuilding. I proposed warning and skipping invalid assessments. Synthetic saved artifacts only; no voice pipeline or API calls. Awaiting maintainer feedback.
+- **Merged tests matching review · Cookbook #3593.** My [review](https://github.com/openai/openai-cookbook/pull/3593#issuecomment-8001686780) proposed a WAV-only fallback without debug ticks or turns. The [merged change](https://github.com/openai/openai-cookbook/commit/dc07f9a353e64203f03806ce280eb31c25f3dc11) contains the matching intervals and transcript values. The PR author implemented the test; named attribution was not located.
+- **Merged tests matching review · Cookbook #3576.** My [CSV histogram review](https://github.com/openai/openai-cookbook/pull/3576#issuecomment-7968442813) proposed two finite-value controls. The [merged tests](https://github.com/openai/openai-cookbook/commit/264a6ffb4ef82b78f62aec210660cfec50c35b5e) cover both matching controls, including price bins 12/18 and finite quantity bins 0/4. The PR author implemented the tests; named attribution was not located.
+- **Closed as superseded · Cookbook #3648.** The original [author acknowledged my test-file collision analysis and adopted a rename](https://github.com/openai/openai-cookbook/pull/3648#issuecomment-8019205957) before closing the PR unmerged. The maintainer's [replacement #3911](https://github.com/openai/openai-cookbook/pull/3911) merged a different implementation and CI tests. I do not claim the original rename shipped in that replacement.
+
+- **Closed as superseded · Cookbook #3446.** My [18 offline saved-scorecard checks](https://github.com/openai/openai-cookbook/pull/3446#issuecomment-8120811716) confirmed the proposed recovery skips truncated JSON but three valid-JSON shapes with missing or wrong-type fields still stop rebuilding. I proposed warning and skipping invalid assessments. Synthetic saved artifacts only; no voice pipeline or API calls. The original PR closed unmerged; maintainer-authored [#3904](https://github.com/openai/openai-cookbook/pull/3904) merged separate recovery tests for missing and null `turns`, matching two of my synthetic findings. The maintainer credited the original PR author, not me.
 
 - **Merged independent review · Cookbook #3307 (December 27).** My [six offline CLI invocations with the real writer](https://github.com/openai/openai-cookbook/pull/3307#issuecomment-8034500308) verified a same-stem result-file collision refuses the second default write without altering either input or the first result; a distinct output path succeeds. The author's [merged PR](https://github.com/openai/openai-cookbook/pull/3307) adds CLI results-path tests using a mocked processor, not my exact real-writer regression. [Merge commit](https://github.com/openai/openai-cookbook/commit/ebdd06d9a50c136c71a8b7ceadfc09be1c67a11c). Independent review, not authorship or named release credit.
 - **Resolved upstream · Cookbook #3750.** My [offline synthetic-speech interval replay](https://github.com/openai/openai-cookbook/issues/3750#issuecomment-8096988680) distinguished response-eligible interruption rates from diagnostic events. The maintainer's [merged fix #3817](https://github.com/openai/openai-cookbook/pull/3817) preserves raw events and applies response eligibility to both scored numerator and denominator, including pending reply windows; it credits the original reporter `bjmuzy`. My independent review is not claimed as the merged fixture or named credit.
@@ -415,6 +450,13 @@ I’ve also reviewed and tested other contributors’ pull requests.
 - [Codex Security Details viewport (PR #4255)](https://github.com/openai/codex-security/pull/4255). Merged and released in [0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0); authored fix, final commit co-authored with Michael D’Angelo.
 
 #### Open for review
+
+- [chz #19](https://github.com/openai/chz/pull/19) · Converted-field runtime validation. Five additional offline cases reproduced both automated review findings; [contract question published](https://github.com/openai/chz/pull/19#issuecomment-8136009829). Open; no merge or release claimed.
+- [chz #20](https://github.com/openai/chz/pull/20) · String-sequence argv round-trip. Private tuple exemption was rejected after compatibility controls failed; [caster contract question published](https://github.com/openai/chz/pull/20#discussion_r5069642385). Open.
+- [chz #21](https://github.com/openai/chz/pull/21) · Constructor return types in callback validation. 232 offline tests passed, one skip and three optional-test deselections; [automated review](https://github.com/openai/chz/pull/21#issuecomment-8136298474) had no findings at its initial head. Open; human review pending.
+- [GABRIEL #84](https://github.com/openai/GABRIEL/pull/84) · Incomplete embedding checkpoint cleanup; two simulated write failures reproduced and four focused checks passed with the patch. Initial automated review reported no findings. Full package suite not run; open.
+- [GABRIEL #85](https://github.com/openai/GABRIEL/pull/85) · Bound custom bulk embedding callbacks; two baseline failures and six patched controls passed. Initial automated review reported no findings. Full package suite not run; open.
+- [GABRIEL #86](https://github.com/openai/GABRIEL/pull/86) · Wrapped NumPy embedding vectors. [Follow-up correction](https://github.com/openai/GABRIEL/pull/86/commits/6c9154b023274533e94c534240f0235c85a8df0a) preserves the final Series fallback; 20 synthetic controls and local positional binding/checkpoint readback passed. [Review reply](https://github.com/openai/GABRIEL/pull/86#discussion_r5069663217). Full pytest not run; open, pending human review.
 
 - [Codex Action run manifest (PR #194)](https://github.com/openai/codex-action/pull/194). On `f587764`, all four Linux build jobs passed on the fork. In the hosted downstream replay with a fake CLI, success uploaded a manifest, intentional CLI failure uploaded a manifest and left the job failed, and conflicting inputs stopped setup before any manifest was written. Later offline checks on `852a560` passed all 10 manifest tests and confirmed that a real CLI with a loopback mock wrote both success and failure manifests while preserving the Action result. The PR remains open at `65df0bf`. GitHub reports `action_required` for Verify TypeScript Build on that head. [Fork build](https://github.com/TheOutlandsDev/codex-action/actions/runs/44228787428) · [Hosted downstream results](https://github.com/openai/codex-action/pull/194#issuecomment-7099934486) · [Current build check](https://github.com/openai/codex-action/actions/runs/49896895169)
 - [Codex Action command environments (PR #196)](https://github.com/openai/codex-action/pull/196). The README explains which workflow environment variables reach the CLI and how Codex applies a separate policy to commands it runs. Four earlier offline Linux cases passed with a fake CLI. On `b4da012`, two offline Linux `drop-sudo` runs with Codex CLI `0.177.1` and a loopback mock confirmed that the marker reached the CLI in both cases and reached the shell command only when policy allowed it. Both runs emitted `final-message`. Hosted execution and live OIDC authentication remain unverified. The PR remains open at `b4da012`, and GitHub reports `action_required` for Verify TypeScript Build. [Offline results](https://github.com/openai/codex-action/pull/196#testing) · [Current build check](https://github.com/openai/codex-action/actions/runs/47953858879)
